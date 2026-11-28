@@ -1,6 +1,6 @@
 {
  "Taipei": {
-  "live": 1197,
+  "live": 1196,
   "records": 0,
   "kept": 0,
   "cors": "*",
@@ -15,9 +15,9 @@
   "live": 0
  },
  "Taoyuan": {
-  "live": 199,
+  "live": 192,
   "records": 154,
-  "kept": 126,
+  "kept": 123,
   "cors": "*",
   "sample_live": [
    "AO0100003",
@@ -26,57 +26,59 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "AO020011",
+    "CarParkID": "AO010001",
     "CarParkName": {
-     "Zh_tw": "南園停車場"
+     "Zh_tw": "西門地下停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "府交停第1070328917號",
-    "OperatorID": "TAO86711789",
-    "Description": "汽車60機車20",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
+    "CarParkRegNo": "府交停第1080212568號",
+    "OperatorID": "TAO80304384",
+    "Description": "地下二層停車場",
+    "CarParkType": 3,
+    "ParkingGuideType": 2,
     "ParkingTypes": [
-     4
+     2
     ],
     "ParkingSiteTypes": [
-     20
+     19
     ],
     "ChargeTypes": [
-     1,
-     3
+     1
     ],
-    "Telephone": "(03)4275807",
+    "Telephone": "(03)3310804",
+    "EmergencyPhone": "0800021111    ",
     "CarParkPosition": {
-     "PositionLat": 24.971500396728516,
-     "PositionLon": 121.22846984863281
+     "PositionLat": 24.99394989013672,
+     "PositionLon": 121.30442810058594
     },
-    "Email": "didier0209@gmail.com",
-    "Address": "桃園市中壢區南園二路",
-    "FareDescription": "30/h",
+    "Email": "kennylin77@gmail.com",
+    "Address": "桃園市桃園區育樂街42-1號",
+    "WebURL": "https://www.youparking.com.tw/",
+    "FareDescription": "計時:30元/時，每日最高150元",
+    "SpecialOfferDescription": "身障優惠",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 0,
-    "EVRechargingAvailable": 0,
+    "EVRechargingAvailable": 1,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
-    "OvernightPermitted": 0,
-    "TicketMachine": 0,
-    "Toilet": 0,
+    "OvernightPermitted": 1,
+    "TicketMachine": 1,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
-    "Lighting": 0,
-    "SecureParking": 0,
+    "Gated": 1,
+    "Lighting": 1,
+    "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
-    "Supervision": 0,
+    "SecurityGuard": 1,
+    "Supervision": 1,
     "City": "Taoyuan",
     "CityCode": "TAO"
    }
@@ -94,13 +96,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "26P0C0001A",
+    "CarParkID": "08P1C0078A",
     "CarParkName": {
-     "Zh_tw": "霧峰區-公所-本堂里多功能P"
+     "Zh_tw": "北屯區-民營-浤睿長富站P"
     },
     "CarParkShortName": {},
-    "OperatorID": "12745271",
-    "Description": "(112)中市交停規證字第212號，自2023年10月20日至2038年10月19日止，公所委外竑穗興業股份有限公司運營(契約起迄：114.08.01~117.07.31)。",
+    "OperatorID": "83388669",
+    "Description": "(113)中市交停規證字第061號，自2024年3月18日至2029年1月31日止，浤睿興業有限公司運營。",
     "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -113,16 +115,16 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.05801,
-     "PositionLon": 120.69716
+     "PositionLat": 24.18089,
+     "PositionLon": 120.70546
     },
-    "Address": "臺中市霧峰區中正路675巷與育群路交叉口",
-    "FareDescription": "10元/半小時，月租1800元/月",
+    "Address": "台中市北屯區長貴街58號後方空地",
+    "FareDescription": "每小時新台幣80元。汽車月租每月每輛新臺幣6,000元整。",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
+    "IsPublic": 0,
     "IsMotorcycle": 0,
-    "OperationType": 1,
-    "LiveOccuppancyAvailable": 1,
+    "OperationType": 3,
+    "LiveOccuppancyAvailable": 0,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
@@ -158,34 +160,102 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "61620111-1",
+    "CarParkID": "89096083",
     "CarParkName": {
-     "Zh_tw": "立德停車場B區"
+     "Zh_tw": "萬昌街停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "64912334",
-    "Description": "小型車25格(含身心障礙停車為1格)",
+    "OperatorID": "80304384",
+    "Description": "平面停車場小型車32格（含身心障礙車1格、婦幼車格1格及綠能車位2格）",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     254
+     2
     ],
     "ParkingSiteTypes": [
-     254
+     4
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 22.97654,
-     "PositionLon": 120.21495
+     "PositionLat": 22.99106,
+     "PositionLon": 120.21046
     },
-    "Address": "台南市東區立德八路與立德一路交叉口南側",
-    "FareDescription": "計時20元/時,當日最高120元時(跨日重新計費)",
+    "Address": "臺南市北區萬昌街85號對面停車場",
+    "FareDescription": "計時20元/時，12小時內最高240元",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 1,
+    "MonthlyTicketAvailable": 1,
+    "SeasonTicketAvailable": 1,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 1,
+    "SecureParking": 1,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 1,
+    "Supervision": 1,
+    "City": "Tainan",
+    "CityCode": "TNN"
+   }
+  ]
+ },
+ "Kaohsiung": {
+  "live": 732,
+  "records": 755,
+  "kept": 732,
+  "cors": "*",
+  "sample_live": [
+   "KHA00001",
+   "KHA00002",
+   "KHA00003"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "KHB01272",
+    "CarParkName": {
+     "Zh_tw": "台糖芎蕉停車場"
+    },
+    "CarParkShortName": {},
+    "CarParkRegNo": "停7352",
+    "OperatorID": "99732750",
+    "Description": "小型車49格（含身障車位1格）",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     255,
+     4
+    ],
+    "ParkingSiteTypes": [
+     254,
+     11
+    ],
+    "ChargeTypes": [
+     1,
+     3
+    ],
+    "CarParkPosition": {
+     "PositionLat": 22.75148,
+     "PositionLon": 120.33231
+    },
+    "Address": "高雄市楠梓區芎蕉段10-1地號（卓越路51巷6號旁）",
+    "FareDescription": "1.計時收費：前半小時20元，後續每半小時10元（當日最高收費150元）2.月租收費：每月1,500元",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 0,
+    "IsMotorcycle": 0,
+    "OperationType": 3,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
@@ -200,75 +270,10 @@
     "Shop": 0,
     "Gated": 1,
     "Lighting": 1,
-    "SecureParking": 1,
+    "SecureParking": 0,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
-    "Supervision": 1,
-    "City": "Tainan",
-    "CityCode": "TNN"
-   }
-  ]
- },
- "Kaohsiung": {
-  "live": 731,
-  "records": 755,
-  "kept": 731,
-  "cors": "*",
-  "sample_live": [
-   "KHA00001",
-   "KHA00002",
-   "KHA00003"
-  ],
-  "sample_park": [
-   {
-    "CarParkID": "KHB00255",
-    "CarParkName": {
-     "Zh_tw": "谷杉興華林森停車場"
-    },
-    "CarParkShortName": {},
-    "CarParkRegNo": "停7092",
-    "OperatorID": "82929218",
-    "Description": "小型車8輛(含身心障礙者專用停車位1輛)。",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
-    "ParkingTypes": [
-     4
-    ],
-    "ParkingSiteTypes": [
-     20
-    ],
-    "ChargeTypes": [
-     1
-    ],
-    "CarParkPosition": {
-     "PositionLat": 22.63228,
-     "PositionLon": 120.30442
-    },
-    "Address": "興華路49號對面",
-    "FareDescription": "計時收費：每半小時50元(當日連續停放最高收費500元)。月租收費：每月5,000元。 ",
-    "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 0,
-    "IsMotorcycle": 0,
-    "OperationType": 3,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 0,
-    "SeasonTicketAvailable": 0,
-    "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
-    "OvernightPermitted": 1,
-    "TicketMachine": 0,
-    "Toilet": 0,
-    "Restaurant": 0,
-    "GasStation": 0,
-    "Shop": 0,
-    "Gated": 1,
-    "Lighting": 1,
-    "SecureParking": 1,
-    "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
+    "SecurityGuard": 1,
     "Supervision": 1,
     "SupervisionType": 1,
     "City": "Kaohsiung",
@@ -288,34 +293,34 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE12705",
+    "CarParkID": "KEE12706",
     "CarParkName": {
-     "Zh_tw": "光明停一停車場",
-     "En": "Guangming 1st Parking Lot"
+     "Zh_tw": "光明停二停車場",
+     "En": "Guangming 2st Parking Lot"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "基市停車登字第109012號",
+    "CarParkRegNo": "基市停車登字第109011號",
     "OperatorID": "80682490",
-    "Description": "平面式小型車 56 格(含身心障礙停車位2格 婦幼專用車位1格)",
+    "Description": "平面式小型車 101 格(含身心障礙停車位3格 婦幼專用車位2格)",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      4
     ],
     "ParkingSiteTypes": [
-     19,
+     21,
      20
     ],
     "ChargeTypes": [
-     3,
-     1
+     1,
+     3
     ],
     "EmergencyPhone": "0900219002",
     "CarParkPosition": {
-     "PositionLat": 25.09808,
-     "PositionLon": 121.71691
+     "PositionLat": 25.09675,
+     "PositionLon": 121.71562
     },
-    "Address": "基隆市七堵區光明路空地(七堵區行政大樓旁)",
+    "Address": "基隆市七堵區光明路與七堵地下道交叉口",
     "ImageURLs": [
      ""
     ],
@@ -344,7 +349,6 @@
     "ProhibitedForAnyHazardousMaterialLoads": 1,
     "SecurityGuard": 0,
     "Supervision": 1,
-    "LandMark": "七堵區行政大樓",
     "City": "Keelung",
     "CityCode": "KEE"
    }
@@ -375,59 +379,58 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "yun12019",
+    "CarParkID": "yun12015",
     "CarParkName": {
-     "Zh_tw": "雲林溪美食廣場停車場"
+     "Zh_tw": "DS Parking東燊停車場(國民運動中心莊敬路)"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "1130600277-1",
-    "OperatorID": "80743546",
-    "Description": "無",
+    "CarParkRegNo": "1120600011-1",
+    "OperatorID": "08772486",
+    "Description": "平面停車場",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     1,
-     2,
-     4
+     4,
+     2
     ],
     "ParkingSiteTypes": [
-     4,
-     8,
-     5
+     5,
+     6
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.706368,
-     "PositionLon": 120.5387749
+     "PositionLat": 23.703273,
+     "PositionLon": 120.54337
     },
-    "Address": "640雲林縣斗六市城頂街170號 對面",
-    "FareDescription": "一小時20元",
+    "Address": "640雲林縣斗六市公正街195巷2號",
+    "FareDescription": "平日 10元/30分，最高收費120元\r\n假日 15元/30分，最高收費150元",
+    "SpecialOfferDescription": "前10分鐘免費",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
-    "LiveOccuppancyAvailable": 1,
+    "LiveOccuppancyAvailable": 0,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
     "OvernightPermitted": 1,
-    "TicketMachine": 1,
-    "Toilet": 1,
+    "TicketMachine": 0,
+    "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 1,
     "Lighting": 1,
     "SecureParking": 1,
-    "TicketOffice": 1,
+    "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
-    "Supervision": 1,
-    "SupervisionType": 254,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "SupervisionType": 1,
     "City": "YunlinCounty",
     "CityCode": "YUN"
    }
