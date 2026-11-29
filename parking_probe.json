@@ -15,9 +15,9 @@
   "live": 0
  },
  "Taoyuan": {
-  "live": 192,
+  "live": 195,
   "records": 154,
-  "kept": 123,
+  "kept": 124,
   "cors": "*",
   "sample_live": [
    "AO0100003",
@@ -26,59 +26,57 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "AO010001",
+    "CarParkID": "AO020011",
     "CarParkName": {
-     "Zh_tw": "西門地下停車場"
+     "Zh_tw": "南園停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "府交停第1080212568號",
-    "OperatorID": "TAO80304384",
-    "Description": "地下二層停車場",
-    "CarParkType": 3,
-    "ParkingGuideType": 2,
+    "CarParkRegNo": "府交停第1070328917號",
+    "OperatorID": "TAO86711789",
+    "Description": "汽車60機車20",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
     "ParkingTypes": [
-     2
+     4
     ],
     "ParkingSiteTypes": [
-     19
+     20
     ],
     "ChargeTypes": [
-     1
+     1,
+     3
     ],
-    "Telephone": "(03)3310804",
-    "EmergencyPhone": "0800021111    ",
+    "Telephone": "(03)4275807",
     "CarParkPosition": {
-     "PositionLat": 24.99394989013672,
-     "PositionLon": 121.30442810058594
+     "PositionLat": 24.971500396728516,
+     "PositionLon": 121.22846984863281
     },
-    "Email": "kennylin77@gmail.com",
-    "Address": "桃園市桃園區育樂街42-1號",
-    "WebURL": "https://www.youparking.com.tw/",
-    "FareDescription": "計時:30元/時，每日最高150元",
-    "SpecialOfferDescription": "身障優惠",
+    "Email": "didier0209@gmail.com",
+    "Address": "桃園市中壢區南園二路",
+    "FareDescription": "30/h",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 0,
-    "EVRechargingAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
-    "OvernightPermitted": 1,
-    "TicketMachine": 1,
-    "Toilet": 1,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 1,
-    "Lighting": 1,
-    "SecureParking": 1,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
-    "Supervision": 1,
+    "SecurityGuard": 0,
+    "Supervision": 0,
     "City": "Taoyuan",
     "CityCode": "TAO"
    }
@@ -96,13 +94,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "08P1C0078A",
+    "CarParkID": "05P1C0036A",
     "CarParkName": {
-     "Zh_tw": "北屯區-民營-浤睿長富站P"
+     "Zh_tw": "北區-民營-太原停20P"
     },
     "CarParkShortName": {},
-    "OperatorID": "83388669",
-    "Description": "(113)中市交停規證字第061號，自2024年3月18日至2029年1月31日止，浤睿興業有限公司運營。",
+    "OperatorID": "12606833",
+    "Description": "(112)中市交停規證字第131號(更一)，自2023年10月31日至2028年7月11日止，車麗屋汽車百貨股份有限公司運營。",
     "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -115,11 +113,11 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.18089,
-     "PositionLon": 120.70546
+     "PositionLat": 24.16058,
+     "PositionLon": 120.699029
     },
-    "Address": "台中市北屯區長貴街58號後方空地",
-    "FareDescription": "每小時新台幣80元。汽車月租每月每輛新臺幣6,000元整。",
+    "Address": "太原車站南側",
+    "FareDescription": "平日:15元/半小時，平日當日最高150元。\r\n假日:20元/半小時，假日當日最高200元。\r\n月票:2500元/月",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
@@ -160,43 +158,43 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "89096083",
+    "CarParkID": "61543240",
     "CarParkName": {
-     "Zh_tw": "萬昌街停車場"
+     "Zh_tw": "小東社宅地下停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "80304384",
-    "Description": "平面停車場小型車32格（含身心障礙車1格、婦幼車格1格及綠能車位2格）",
-    "CarParkType": 1,
+    "OperatorID": "50822121",
+    "Description": "小型車339格(含身心障礙停車格7格、婦幼車格8格)。",
+    "CarParkType": 3,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      2
     ],
     "ParkingSiteTypes": [
-     4
+     20
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 22.99106,
-     "PositionLon": 120.21046
+     "PositionLat": 23.00311,
+     "PositionLon": 120.21361
     },
-    "Address": "臺南市北區萬昌街85號對面停車場",
-    "FareDescription": "計時20元/時，12小時內最高240元",
+    "Address": "臺南市北區北門路2段122號地下停車場",
+    "FareDescription": "計時30元/時",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 1,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
-    "TicketMachine": 0,
-    "Toilet": 0,
+    "TicketMachine": 1,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
@@ -213,9 +211,9 @@
   ]
  },
  "Kaohsiung": {
-  "live": 732,
+  "live": 731,
   "records": 755,
-  "kept": 732,
+  "kept": 731,
   "cors": "*",
   "sample_live": [
    "KHA00001",
@@ -224,56 +222,54 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KHB01272",
+    "CarParkID": "KHB01277",
     "CarParkName": {
-     "Zh_tw": "台糖芎蕉停車場"
+     "Zh_tw": "勁侶港美停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "停7352",
-    "OperatorID": "99732750",
-    "Description": "小型車49格（含身障車位1格）",
+    "CarParkRegNo": "停7366",
+    "OperatorID": "28363050",
+    "Description": "小型車54輛(含身心障礙車位2輛、充電車位1輛)",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     255,
      4
     ],
     "ParkingSiteTypes": [
-     254,
-     11
+     254
     ],
     "ChargeTypes": [
      1,
      3
     ],
     "CarParkPosition": {
-     "PositionLat": 22.75148,
-     "PositionLon": 120.33231
+     "PositionLat": 22.5643,
+     "PositionLon": 120.34057
     },
-    "Address": "高雄市楠梓區芎蕉段10-1地號（卓越路51巷6號旁）",
-    "FareDescription": "1.計時收費：前半小時20元，後續每半小時10元（當日最高收費150元）2.月租收費：每月1,500元",
+    "Address": "高雄市小港區小港里港美街203號東南側空地",
+    "FareDescription": "計時收費：每半小時30元(當日連續停放最高收費250元) 。月租收費：每月4,000元。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 0,
+    "EVRechargingAvailable": 1,
     "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 0,
+    "SeasonTicketAvailable": 1,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
-    "TicketMachine": 0,
+    "TicketMachine": 1,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 1,
     "Lighting": 1,
-    "SecureParking": 0,
+    "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
+    "SecurityGuard": 0,
     "Supervision": 1,
     "SupervisionType": 1,
     "City": "Kaohsiung",
@@ -293,62 +289,60 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE12706",
+    "CarParkID": "KEE12103",
     "CarParkName": {
-     "Zh_tw": "光明停二停車場",
-     "En": "Guangming 2st Parking Lot"
+     "Zh_tw": "力揚基隆義二"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "基市停車登字第109011號",
-    "OperatorID": "80682490",
-    "Description": "平面式小型車 101 格(含身心障礙停車位3格 婦幼專用車位2格)",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
+    "CarParkRegNo": "84136348",
+    "OperatorID": "72882495",
+    "Description": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
+    "CarParkType": 255,
+    "ParkingGuideType": 255,
     "ParkingTypes": [
-     4
+     255
     ],
     "ParkingSiteTypes": [
-     21,
-     20
+     255
     ],
     "ChargeTypes": [
-     1,
-     3
+     255
     ],
-    "EmergencyPhone": "0900219002",
+    "EmergencyPhone": "02-2455-1299",
     "CarParkPosition": {
-     "PositionLat": 25.09675,
-     "PositionLon": 121.71562
+     "PositionLat": 25.1365,
+     "PositionLon": 121.74892
     },
-    "Address": "基隆市七堵區光明路與七堵地下道交叉口",
+    "Address": "義二路266號(斜對面)",
     "ImageURLs": [
      ""
     ],
-    "WebURL": "https://www.altob.com.tw/",
-    "FareDescription": "小型車每小時30元。",
+    "FareDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
+    "SpecialOfferDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
-    "LiveOccuppancyAvailable": 1,
+    "LiveOccuppancyAvailable": 0,
     "EVRechargingAvailable": 1,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
-    "OvernightPermitted": 1,
-    "TicketMachine": 1,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 0,
-    "Lighting": 1,
-    "SecureParking": 1,
+    "Lighting": 0,
+    "SecureParking": 0,
     "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 1,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
-    "Supervision": 1,
+    "Supervision": 0,
+    "SupervisionType": 255,
     "City": "Keelung",
     "CityCode": "KEE"
    }
