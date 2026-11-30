@@ -1,6 +1,6 @@
 {
  "Taipei": {
-  "live": 1196,
+  "live": 1200,
   "records": 0,
   "kept": 0,
   "cors": "*",
@@ -15,9 +15,9 @@
   "live": 0
  },
  "Taoyuan": {
-  "live": 195,
+  "live": 200,
   "records": 154,
-  "kept": 124,
+  "kept": 125,
   "cors": "*",
   "sample_live": [
    "AO0100003",
@@ -26,57 +26,59 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "AO020011",
+    "CarParkID": "AO010001",
     "CarParkName": {
-     "Zh_tw": "南園停車場"
+     "Zh_tw": "西門地下停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "府交停第1070328917號",
-    "OperatorID": "TAO86711789",
-    "Description": "汽車60機車20",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
+    "CarParkRegNo": "府交停第1080212568號",
+    "OperatorID": "TAO80304384",
+    "Description": "地下二層停車場",
+    "CarParkType": 3,
+    "ParkingGuideType": 2,
     "ParkingTypes": [
-     4
+     2
     ],
     "ParkingSiteTypes": [
-     20
+     19
     ],
     "ChargeTypes": [
-     1,
-     3
+     1
     ],
-    "Telephone": "(03)4275807",
+    "Telephone": "(03)3310804",
+    "EmergencyPhone": "0800021111    ",
     "CarParkPosition": {
-     "PositionLat": 24.971500396728516,
-     "PositionLon": 121.22846984863281
+     "PositionLat": 24.99394989013672,
+     "PositionLon": 121.30442810058594
     },
-    "Email": "didier0209@gmail.com",
-    "Address": "桃園市中壢區南園二路",
-    "FareDescription": "30/h",
+    "Email": "kennylin77@gmail.com",
+    "Address": "桃園市桃園區育樂街42-1號",
+    "WebURL": "https://www.youparking.com.tw/",
+    "FareDescription": "計時:30元/時，每日最高150元",
+    "SpecialOfferDescription": "身障優惠",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 0,
-    "EVRechargingAvailable": 0,
+    "EVRechargingAvailable": 1,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
-    "OvernightPermitted": 0,
-    "TicketMachine": 0,
-    "Toilet": 0,
+    "OvernightPermitted": 1,
+    "TicketMachine": 1,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
-    "Lighting": 0,
-    "SecureParking": 0,
+    "Gated": 1,
+    "Lighting": 1,
+    "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
-    "Supervision": 0,
+    "SecurityGuard": 1,
+    "Supervision": 1,
     "City": "Taoyuan",
     "CityCode": "TAO"
    }
@@ -94,13 +96,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "05P1C0036A",
+    "CarParkID": "25P1C0005A",
     "CarParkName": {
-     "Zh_tw": "北區-民營-太原停20P"
+     "Zh_tw": "龍井區-民營-城市車旅-藝術街站P"
     },
     "CarParkShortName": {},
-    "OperatorID": "12606833",
-    "Description": "(112)中市交停規證字第131號(更一)，自2023年10月31日至2028年7月11日止，車麗屋汽車百貨股份有限公司運營。",
+    "OperatorID": "12745271",
+    "Description": "(114)中市交停規證字第004號，自2025年1月8日至2025年11月15日止，竑穗興業股份有限公司運營。",
     "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -113,11 +115,11 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.16058,
-     "PositionLon": 120.699029
+     "PositionLat": 24.187917,
+     "PositionLon": 120.591681
     },
-    "Address": "太原車站南側",
-    "FareDescription": "平日:15元/半小時，平日當日最高150元。\r\n假日:20元/半小時，假日當日最高200元。\r\n月票:2500元/月",
+    "Address": "臺中市龍井區藝術街107巷1號旁空地",
+    "FareDescription": "50元/半小時，汽車月租每月每輛新臺幣3600元。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
@@ -158,14 +160,14 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "61543240",
+    "CarParkID": "47885804",
     "CarParkName": {
-     "Zh_tw": "小東社宅地下停車場"
+     "Zh_tw": "萬昌停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "50822121",
-    "Description": "小型車339格(含身心障礙停車格7格、婦幼車格8格)。",
-    "CarParkType": 3,
+    "OperatorID": "80304384",
+    "Description": "平面式小型車27格(含身心障礙停1格、婦幼車格1格及綠能車位1格)。",
+    "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      2
@@ -177,11 +179,11 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.00311,
-     "PositionLon": 120.21361
+     "PositionLat": 22.99107,
+     "PositionLon": 120.21055
     },
-    "Address": "臺南市北區北門路2段122號地下停車場",
-    "FareDescription": "計時30元/時",
+    "Address": "台南市中西區青年路226巷6弄路口",
+    "FareDescription": "計時20/H，當日最高200元(跨日重計)，月租2500元",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
@@ -189,77 +191,11 @@
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
+    "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
+    "WheelchairAccessible": 0,
     "OvernightPermitted": 1,
-    "TicketMachine": 1,
-    "Toilet": 1,
-    "Restaurant": 0,
-    "GasStation": 0,
-    "Shop": 0,
-    "Gated": 0,
-    "Lighting": 1,
-    "SecureParking": 1,
-    "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
-    "Supervision": 1,
-    "City": "Tainan",
-    "CityCode": "TNN"
-   }
-  ]
- },
- "Kaohsiung": {
-  "live": 731,
-  "records": 755,
-  "kept": 731,
-  "cors": "*",
-  "sample_live": [
-   "KHA00001",
-   "KHA00002",
-   "KHA00003"
-  ],
-  "sample_park": [
-   {
-    "CarParkID": "KHB01277",
-    "CarParkName": {
-     "Zh_tw": "勁侶港美停車場"
-    },
-    "CarParkShortName": {},
-    "CarParkRegNo": "停7366",
-    "OperatorID": "28363050",
-    "Description": "小型車54輛(含身心障礙車位2輛、充電車位1輛)",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
-    "ParkingTypes": [
-     4
-    ],
-    "ParkingSiteTypes": [
-     254
-    ],
-    "ChargeTypes": [
-     1,
-     3
-    ],
-    "CarParkPosition": {
-     "PositionLat": 22.5643,
-     "PositionLon": 120.34057
-    },
-    "Address": "高雄市小港區小港里港美街203號東南側空地",
-    "FareDescription": "計時收費：每半小時30元(當日連續停放最高收費250元) 。月租收費：每月4,000元。",
-    "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 0,
-    "IsMotorcycle": 0,
-    "OperationType": 3,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
-    "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
-    "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
-    "OvernightPermitted": 1,
-    "TicketMachine": 1,
+    "TicketMachine": 0,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
@@ -271,11 +207,14 @@
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
     "Supervision": 1,
-    "SupervisionType": 1,
-    "City": "Kaohsiung",
-    "CityCode": "KHH"
+    "City": "Tainan",
+    "CityCode": "TNN"
    }
   ]
+ },
+ "Kaohsiung": {
+  "live": 731,
+  "error": "too many requests"
  },
  "Keelung": {
   "live": 86,
@@ -289,14 +228,14 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE12103",
+    "CarParkID": "KEE11101",
     "CarParkName": {
-     "Zh_tw": "力揚基隆義二"
+     "Zh_tw": "力揚基隆信二立體"
     },
     "CarParkShortName": {},
     "CarParkRegNo": "84136348",
-    "OperatorID": "72882495",
-    "Description": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
+    "OperatorID": "92794317",
+    "Description": "",
     "CarParkType": 255,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -310,15 +249,14 @@
     ],
     "EmergencyPhone": "02-2455-1299",
     "CarParkPosition": {
-     "PositionLat": 25.1365,
-     "PositionLon": 121.74892
+     "PositionLat": 25.130823,
+     "PositionLon": 121.7463
     },
-    "Address": "義二路266號(斜對面)",
+    "Address": "信二路232之1號",
     "ImageURLs": [
      ""
     ],
-    "FareDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
-    "SpecialOfferDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2455-1299n業務經理:鄭雲龍 Brian Cheng",
+    "FareDescription": "詳細費率請洽停車場",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
@@ -358,7 +296,7 @@
   "live": 0
  },
  "ChanghuaCounty": {
-  "live": 0
+  "error": "too many requests"
  },
  "NantouCounty": {
   "live": 0
@@ -431,33 +369,163 @@
   ]
  },
  "Chiayi": {
-  "error": "too many requests"
+  "live": 0
  },
  "ChiayiCounty": {
-  "error": "too many requests"
+  "live": 0
  },
  "PingtungCounty": {
   "error": "too many requests"
  },
  "YilanCounty": {
-  "error": "too many requests"
+  "live": 72,
+  "records": 79,
+  "kept": 41,
+  "cors": "*",
+  "sample_live": [
+   "1",
+   "104",
+   "108"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "55",
+    "CarParkName": {
+     "Zh_tw": "臺鐵礁溪站前停車場"
+    },
+    "CarParkShortName": {},
+    "CarParkRegNo": "\r\n      ",
+    "OperatorID": "27858527",
+    "Description": "",
+    "CarParkType": 255,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     255
+    ],
+    "ParkingSiteTypes": [
+     10
+    ],
+    "ChargeTypes": [
+     1
+    ],
+    "CarParkPosition": {
+     "PositionLat": 24.82699,
+     "PositionLon": 121.77496
+    },
+    "Address": "宜蘭縣礁溪鄉德陽村溫泉路1號",
+    "FareDescription": "未知",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 1,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "City": "YilanCounty",
+    "CityCode": "ILA"
+   }
+  ]
  },
  "HualienCounty": {
-  "error": "too many requests"
+  "live": 18,
+  "records": 83,
+  "kept": 18,
+  "cors": "*",
+  "sample_live": [
+   "A00001",
+   "A00002",
+   "A00004"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "A00031",
+    "CarParkName": {
+     "Zh_tw": " 東芥東大門停車場"
+    },
+    "CarParkShortName": {
+     "Zh_tw": " 東芥東大門停車場"
+    },
+    "CarParkRegNo": "花縣停車場109登字第017號",
+    "OperatorID": "HUA85056975",
+    "Description": "平面式161個停車位",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     4
+    ],
+    "ParkingSiteTypes": [
+     10,
+     21
+    ],
+    "ChargeTypes": [
+     1,
+     3
+    ],
+    "Telephone": "(03)8527733",
+    "CarParkPosition": {
+     "PositionLat": 23.972890853881836,
+     "PositionLon": 121.60970306396484
+    },
+    "Email": "f0937977187@hotmail.com",
+    "Address": "花蓮縣花蓮市重慶路480號",
+    "FareDescription": "平日40元/時、假日60元/時",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 0,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 1,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 1,
+    "City": "HualienCounty",
+    "CityCode": "HUA"
+   }
+  ]
  },
  "TaitungCounty": {
-  "error": "too many requests"
+  "live": 0
  },
  "KinmenCounty": {
   "error": "too many requests"
  },
  "PenghuCounty": {
-  "error": "too many requests"
+  "live": 0
  },
  "LienchiangCounty": {
-  "error": "too many requests"
+  "live": 0
  },
  "filter_test": {
-  "error": "too many requests"
+  "error": "HTTP Error 400: Bad Request"
  }
 }
