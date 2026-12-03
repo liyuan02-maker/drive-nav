@@ -1,23 +1,78 @@
 {
  "Taipei": {
   "live": 1191,
-  "records": 0,
-  "kept": 0,
+  "records": 1396,
+  "kept": 999,
   "cors": "*",
   "sample_live": [
    "916",
    "932",
    "TPE0001"
   ],
-  "sample_park": []
+  "sample_park": [
+   {
+    "CarParkID": "TPE1873",
+    "CarParkName": {
+     "Zh_tw": "東門市場停車場"
+    },
+    "CarParkShortName": {},
+    "OperatorID": "21201573",
+    "Description": "大型車:0格，小型車:10格(含身心障礙停車位1格)，機車:0格，充電格位:1格",
+    "CarParkType": 254,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     1
+    ],
+    "ParkingSiteTypes": [
+     13,
+     17,
+     14
+    ],
+    "ChargeTypes": [
+     1
+    ],
+    "EmergencyPhone": "22462098",
+    "CarParkPosition": {
+     "PositionLat": 25.03609,
+     "PositionLon": 121.52675
+    },
+    "Address": "臺北市中正區杭州南路1段131巷24號",
+    "FareDescription": "計時：小型車200元/時，停車全程以半小時計。",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 1,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "City": "Taipei",
+    "CityCode": "TPE"
+   }
+  ]
  },
  "NewTaipei": {
   "live": 0
  },
  "Taoyuan": {
-  "live": 159,
+  "live": 158,
   "records": 154,
-  "kept": 108,
+  "kept": 107,
   "cors": "*",
   "sample_live": [
    "AO0100005",
@@ -85,9 +140,9 @@
   ]
  },
  "Taichung": {
-  "live": 1141,
+  "live": 1144,
   "records": 1198,
-  "kept": 1099,
+  "kept": 1102,
   "cors": "*",
   "sample_live": [
    "01P0C0001E",
@@ -96,14 +151,14 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "18P1C0008A",
+    "CarParkID": "28P1C0017C",
     "CarParkName": {
-     "Zh_tw": "大雅區-民營-城市車旅-大雅永昌站P"
+     "Zh_tw": "大里區-民營-城市車旅-大里軟體園區站P"
     },
     "CarParkShortName": {},
     "OperatorID": "12745271",
-    "Description": "(114)中市交停規證字第124號，自2025年8月19日至2027年12月31日止，竑穗興業股份有限公司運營。",
-    "CarParkType": 1,
+    "Description": "(113)中市交停規證字第002號，自2024年1月9日至2028年5月31日止，竑穗興業股份有限公司運營。",
+    "CarParkType": 3,
     "ParkingGuideType": 255,
     "ParkingTypes": [
      255
@@ -115,16 +170,16 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.22205,
-     "PositionLon": 120.64444
+     "PositionLat": 24.084811,
+     "PositionLon": 120.696302
     },
-    "Address": "臺中市大雅區中山北路451巷19弄16號旁空地",
-    "FareDescription": "40元/半小時，月租3600元",
+    "Address": "台中市大里區科技路1號B3",
+    "FareDescription": "收費上限:汽車臨時停車每半小時新台幣40元，汽車月租每月每輛新台幣4000元",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
-    "LiveOccuppancyAvailable": 1,
+    "LiveOccuppancyAvailable": 0,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
@@ -160,13 +215,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "88918738",
+    "CarParkID": "81319060",
     "CarParkName": {
-     "Zh_tw": "竑穗新營和平停車場"
+     "Zh_tw": "竑穗富北停車場"
     },
     "CarParkShortName": {},
     "OperatorID": "12745271",
-    "Description": "平面式小型車22格(含身心障礙1格、婦幼車格1格及綠能車位1格)。",
+    "Description": "平面式小型車11 格(含身心障礙1格、婦幼車格1格及綠能車位1格)。",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
@@ -179,10 +234,10 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.30004,
-     "PositionLon": 120.30997
+     "PositionLat": 22.9982,
+     "PositionLon": 120.21158
     },
-    "Address": "台南市新營區新進路二段109號旁   永平",
+    "Address": "臺南市北區富北街2號旁停車場",
     "FareDescription": "",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
@@ -213,7 +268,7 @@
   ]
  },
  "Kaohsiung": {
-  "live": 729,
+  "live": 730,
   "error": "too many requests"
  },
  "Keelung": {
@@ -228,36 +283,38 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE12202",
+    "CarParkID": "KEE12401",
     "CarParkName": {
-     "Zh_tw": "力揚信義區公所"
+     "Zh_tw": "基隆市中和路168巷停車場",
+     "En": "Zhonghe Rd., Parking Lot"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "84136348",
-    "OperatorID": "87547338",
-    "Description": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2465-9419n業務經理:鄭雲龍 Brian Cheng",
-    "CarParkType": 255,
-    "ParkingGuideType": 255,
+    "CarParkRegNo": "基市停車登字第109010號",
+    "OperatorID": "80682490",
+    "Description": "平面式小型車 49 格(含身心障礙停車位1格 婦幼專用車位1格)",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
     "ParkingTypes": [
-     255
+     4
     ],
     "ParkingSiteTypes": [
-     255
+     20
     ],
     "ChargeTypes": [
-     255
+     1,
+     3
     ],
-    "EmergencyPhone": "02-2455-1299",
+    "EmergencyPhone": "0900219002",
     "CarParkPosition": {
-     "PositionLat": 25.12954,
-     "PositionLon": 121.75171
+     "PositionLat": 25.15127,
+     "PositionLon": 121.71499
     },
-    "Address": "信二路179號(旁)(區公所停車場)",
+    "Address": "基隆市中山區中和路168巷大慶大城社區旁",
     "ImageURLs": [
      ""
     ],
-    "FareDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2465-9419n業務經理:鄭雲龍 Brian Cheng",
-    "SpecialOfferDescription": "停車場聯絡人聯絡人:王仁聖聯絡電話:02-2465-9419n業務經理:鄭雲龍 Brian Cheng",
+    "WebURL": "https://www.altob.com.tw/",
+    "FareDescription": "小型車每小時20 元。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
@@ -267,21 +324,21 @@
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
-    "OvernightPermitted": 0,
-    "TicketMachine": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
+    "TicketMachine": 1,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 0,
-    "Lighting": 0,
-    "SecureParking": 0,
+    "Lighting": 1,
+    "SecureParking": 1,
     "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 1,
     "SecurityGuard": 0,
-    "Supervision": 0,
-    "SupervisionType": 255,
+    "Supervision": 1,
+    "LandMark": "大慶大城社區",
     "City": "Keelung",
     "CityCode": "KEE"
    }
@@ -312,12 +369,12 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "yun12015",
+    "CarParkID": "yun12014",
     "CarParkName": {
-     "Zh_tw": "DS Parking東燊停車場(國民運動中心莊敬路)"
+     "Zh_tw": "DS Parking東燊停車場(國民運動中心旁)"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "1120600011-1",
+    "CarParkRegNo": "1120600008-1",
     "OperatorID": "08772486",
     "Description": "平面停車場",
     "CarParkType": 1,
@@ -327,17 +384,17 @@
      4
     ],
     "ParkingSiteTypes": [
-     6,
-     5
+     5,
+     6
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.703273,
-     "PositionLon": 120.54337
+     "PositionLat": 23.702575,
+     "PositionLon": 120.543858
     },
-    "Address": "640雲林縣斗六市公正街195巷2號",
+    "Address": "雲林縣斗六市公正街195巷47號",
     "FareDescription": "平日 10元/30分，最高收費120元\r\n假日 15元/30分，最高收費150元",
     "SpecialOfferDescription": "前10分鐘免費",
     "IsFreeParkingOutOfHours": 0,
@@ -390,13 +447,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "23",
+    "CarParkID": "43",
     "CarParkName": {
-     "Zh_tw": "清標停車場"
+     "Zh_tw": "利騰企業社停車場"
     },
     "CarParkShortName": {},
     "CarParkRegNo": "\r\n      ",
-    "OperatorID": "72632032",
+    "OperatorID": "42003535",
     "Description": "",
     "CarParkType": 255,
     "ParkingGuideType": 1,
@@ -410,10 +467,10 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 24.747426145822,
-     "PositionLon": 121.759967911195
+     "PositionLat": 24.6768145586559,
+     "PositionLon": 121.768008233361
     },
-    "Address": "宜蘭縣宜蘭市校舍段88地號",
+    "Address": "宜蘭縣羅東鎮興東段1119、1119-2、1119-3等3筆地號",
     "FareDescription": "未知",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
@@ -523,6 +580,53 @@
   "live": 0
  },
  "filter_test": {
-  "error": "HTTP Error 400: Bad Request"
+  "asked": [
+   "TPE1873",
+   "TPE0204"
+  ],
+  "got": [
+   {
+    "CarParkID": "TPE1873",
+    "TotalSpaces": 10,
+    "AvailableSpaces": 6,
+    "Availabilities": [
+     {
+      "SpaceType": 1,
+      "NumberOfSpaces": 10,
+      "AvailableSpaces": 6
+     }
+    ],
+    "ServiceStatus": 1,
+    "FullStatus": 0,
+    "ChargeStatus": 1,
+    "DataCollectTime": "2026-12-04T06:11:39+08:00"
+   },
+   {
+    "CarParkID": "TPE0204",
+    "TotalSpaces": 29,
+    "AvailableSpaces": 12,
+    "Availabilities": [
+     {
+      "SpaceType": 1,
+      "NumberOfSpaces": 29,
+      "AvailableSpaces": 12
+     },
+     {
+      "SpaceType": 2,
+      "NumberOfSpaces": 21,
+      "AvailableSpaces": 0
+     },
+     {
+      "SpaceType": 9,
+      "NumberOfSpaces": 1,
+      "AvailableSpaces": 0
+     }
+    ],
+    "ServiceStatus": 1,
+    "FullStatus": 0,
+    "ChargeStatus": 1,
+    "DataCollectTime": "2026-12-04T06:12:16+08:00"
+   }
+  ]
  }
 }
