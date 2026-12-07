@@ -1,49 +1,49 @@
 {
  "Taipei": {
-  "live": 1183,
+  "live": 1189,
   "records": 1780,
-  "kept": 1154,
+  "kept": 1158,
   "cors": "*",
   "sample_live": [
-   "TPE0001",
-   "TPE0002",
-   "TPE0003"
+   "916",
+   "932",
+   "TPE0001"
   ],
   "sample_park": [
    {
-    "CarParkID": "TPE0921",
+    "CarParkID": "TPE0974",
     "CarParkName": {
-     "Zh_tw": "中國信託金融園區停車場"
+     "Zh_tw": "達觀淳境社區停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "21201573",
-    "Description": "大型車:0格，小型車:730格(含身心障礙停車位17格，孕婦、育有六歲以下兒童停車位14格)，機車:2247格(含身心障礙停車位26格)，充電格位:7格",
+    "OperatorID": "27577250",
+    "Description": "大型車:0格，小型車:11格(含身心障礙停車位1格)，機車:0格",
     "CarParkType": 254,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      1
     ],
     "ParkingSiteTypes": [
-     17,
      14,
+     17,
      13
     ],
     "ChargeTypes": [
-     1
+     3
     ],
-    "EmergencyPhone": "0800208333",
+    "EmergencyPhone": "02-27590666",
     "CarParkPosition": {
-     "PositionLat": 25.05888,
-     "PositionLon": 121.61548
+     "PositionLat": 24.99488,
+     "PositionLon": 121.54724
     },
-    "Address": "臺北市南港區經貿二路166、168、170、186、186-1、188、188-1號地下1、3至4層",
-    "FareDescription": "計時：小型車假日、展覽期間80元/時，平日60元/時，停車全程以半小時計。計次：機車30元/次，隔日另計，以00時為基準。月租：小型車全日10,000元/月，機車全日1,000元/月。",
+    "Address": "臺北市文山區景華街128巷2弄7號地下1層",
+    "FareDescription": "月租：小型車全日6,500元/月，日間(09-17)3,000元/月，夜間(17-09)3,500元/月。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
+    "LiveOccuppancyAvailable": 0,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
@@ -70,9 +70,9 @@
   "live": 0
  },
  "Taoyuan": {
-  "live": 153,
+  "live": 158,
   "records": 154,
-  "kept": 104,
+  "kept": 107,
   "cors": "*",
   "sample_live": [
    "AO0100005",
@@ -140,9 +140,9 @@
   ]
  },
  "Taichung": {
-  "live": 1144,
-  "records": 1198,
-  "kept": 1102,
+  "live": 1143,
+  "records": 1197,
+  "kept": 1101,
   "cors": "*",
   "sample_live": [
    "01P0C0001E",
@@ -151,13 +151,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "08P1C0122A",
+    "CarParkID": "10P0C0015A",
     "CarParkName": {
-     "Zh_tw": "北屯區-民營-大合水湳P"
+     "Zh_tw": "豐原區-民營-城市車旅-豐原博愛街站P"
     },
     "CarParkShortName": {},
-    "OperatorID": "42590400",
-    "Description": "(113)中市交停規證字第142號，自2024年6月18日至2027年10月4日止，大合開發股份有限公司運營。",
+    "OperatorID": "12745271",
+    "Description": "(115)中市交停規證字第079號，自2026年5月13日至2028年7月31日止，竑穗興業股份有限公司運營。",
     "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -170,18 +170,18 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.17836,
-     "PositionLon": 120.67129
+     "PositionLat": 24.25052,
+     "PositionLon": 120.72116
     },
-    "Address": "臺中市北屯區大連北街116號對面空地",
-    "FareDescription": "30元/半小時，月租3000元",
+    "Address": "台中市豐原區博愛街43巷11號對面空地",
+    "FareDescription": "40元/半小時，月租3600元。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
-    "LiveOccuppancyAvailable": 0,
+    "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 0,
+    "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
@@ -205,81 +205,75 @@
  },
  "Tainan": {
   "live": 77,
-  "error": "too many requests"
- },
- "Kaohsiung": {
-  "live": 731,
-  "records": 753,
-  "kept": 731,
+  "records": 109,
+  "kept": 76,
   "cors": "*",
   "sample_live": [
-   "KHA00001",
-   "KHA00002",
-   "KHA00003"
+   "00343229",
+   "00343706",
+   "00363651"
   ],
   "sample_park": [
    {
-    "CarParkID": "KHB00889",
+    "CarParkID": "47862942",
     "CarParkName": {
-     "Zh_tw": "全聯鼓山美術南站"
+     "Zh_tw": "西門育賢停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "停5966",
-    "OperatorID": "12745271",
-    "Description": "平面小型車4格",
+    "OperatorID": "70369154",
+    "Description": "平面停車場小型車29格（含身心障礙車格、婦幼車格各1格及綠能車位2格）",
     "CarParkType": 1,
-    "ParkingGuideType": 1,
+    "ParkingGuideType": 2,
     "ParkingTypes": [
      2
     ],
     "ParkingSiteTypes": [
-     16,
-     20,
-     4
+     20
     ],
     "ChargeTypes": [
-     1,
-     3
+     1
     ],
     "CarParkPosition": {
-     "PositionLat": 22.65322,
-     "PositionLon": 120.28579
+     "PositionLat": 23.01533,
+     "PositionLon": 120.20931
     },
-    "Address": "高雄市鼓山區美術南三路231、233號",
-    "FareDescription": "計時收費：平日每小時40元，假日每小時50元",
+    "Address": "臺南市北區西門路4段341巷旁停車場",
+    "FareDescription": "計時20元/時，12小時內最高100元",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 0,
+    "IsPublic": 1,
     "IsMotorcycle": 0,
-    "OperationType": 3,
+    "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 0,
+    "SeasonTicketAvailable": 1,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
+    "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
     "TicketMachine": 0,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 1,
+    "Gated": 0,
     "Lighting": 1,
     "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
     "Supervision": 1,
-    "SupervisionType": 1,
-    "City": "Kaohsiung",
-    "CityCode": "KHH"
+    "City": "Tainan",
+    "CityCode": "TNN"
    }
   ]
  },
+ "Kaohsiung": {
+  "error": "too many requests"
+ },
  "Keelung": {
   "live": 86,
-  "records": 39,
-  "kept": 38,
+  "records": 40,
+  "kept": 39,
   "cors": "*",
   "sample_live": [
    "KEE11101",
@@ -288,61 +282,59 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE12108",
+    "CarParkID": "KEE22705",
     "CarParkName": {
-     "Zh_tw": "復育環保公園停車場"
+     "Zh_tw": "百二停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "52492792",
-    "Description": "平面式小客車100格。",
+    "OperatorID": "29048926",
+    "Description": "小型車142格，含殘障車格3格與電動車專用車格1格",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     1,
-     3,
-     2
-    ],
-    "ParkingSiteTypes": [
-     10,
-     8,
-     13
-    ],
-    "ChargeTypes": [
      1
     ],
-    "EmergencyPhone": "02-87718502",
+    "ParkingSiteTypes": [
+     4
+    ],
+    "ChargeTypes": [
+     3,
+     1
+    ],
+    "EmergencyPhone": "0932237171",
     "CarParkPosition": {
-     "PositionLat": 25.146,
-     "PositionLon": 121.80481
+     "PositionLat": 25.08101,
+     "PositionLon": 121.69766
     },
-    "Address": "基隆市中正區北寧路369巷61號",
+    "Address": "基隆市七堵區百二街76號對面空地",
     "ImageURLs": [
      ""
     ],
-    "FareDescription": "小型車平日每小時20元、假日每小時50元。",
+    "FareDescription": "臨停第一小時30元，第二小時起每小時10元，月租收費：季繳5000元，充電樁使用費1元/分鐘。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
-    "OperationType": 1,
+    "OperationType": 3,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 0,
-    "SeasonTicketAvailable": 0,
+    "EVRechargingAvailable": 1,
+    "MonthlyTicketAvailable": 1,
+    "SeasonTicketAvailable": 1,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
-    "TicketMachine": 0,
-    "Toilet": 1,
+    "TicketMachine": 1,
+    "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 1,
+    "Gated": 0,
     "Lighting": 1,
     "SecureParking": 0,
     "TicketOffice": 1,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 1,
     "Supervision": 1,
+    "LandMark": "0",
     "City": "Keelung",
     "CityCode": "KEE"
    }
@@ -352,7 +344,7 @@
   "live": 0
  },
  "HsinchuCounty": {
-  "error": "too many requests"
+  "error": "<urlopen error [Errno 111] Connection refused>"
  },
  "MiaoliCounty": {
   "live": 0
@@ -373,53 +365,59 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "A01",
+    "CarParkID": "yun12019",
     "CarParkName": {
-     "Zh_tw": "雲林溪加蓋停車場"
+     "Zh_tw": "雲林溪美食廣場停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "1083326081-4",
-    "OperatorID": "YUN87158061",
-    "Description": "平面停車場75個(含無障礙停車位)",
+    "CarParkRegNo": "1130600277-1",
+    "OperatorID": "80743546",
+    "Description": "無",
     "CarParkType": 1,
     "ParkingGuideType": 1,
-    "ParkingTypes": [],
+    "ParkingTypes": [
+     1,
+     2,
+     4
+    ],
     "ParkingSiteTypes": [
-     5,
-     20,
-     19
+     4,
+     8,
+     5
+    ],
+    "ChargeTypes": [
+     1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.706520080566406,
-     "PositionLon": 120.53692626953125
+     "PositionLat": 23.706368,
+     "PositionLon": 120.5387749
     },
-    "Email": "ylhg30208@mail.yunlin.gov.tw",
-    "Address": "雲林縣斗六市民生南路6號",
-    "FareDescription": "每次30元",
+    "Address": "640雲林縣斗六市城頂街170號 對面",
+    "FareDescription": "一小時20元",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
-    "LiveOccuppancyAvailable": 0,
+    "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
+    "WheelchairAccessible": 0,
     "OvernightPermitted": 1,
     "TicketMachine": 1,
-    "Toilet": 0,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 1,
     "Lighting": 1,
     "SecureParking": 1,
-    "TicketOffice": 0,
+    "TicketOffice": 1,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
+    "SecurityGuard": 1,
     "Supervision": 1,
-    "SupervisionType": 1,
+    "SupervisionType": 254,
     "City": "YunlinCounty",
     "CityCode": "YUN"
    }
@@ -506,13 +504,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "5",
+    "CarParkID": "27",
     "CarParkName": {
-     "Zh_tw": "宜蘭縣政府停車場"
+     "Zh_tw": "宜蘭縣羅東鎮南門地下停車場"
     },
     "CarParkShortName": {},
     "CarParkRegNo": "\r\n      ",
-    "OperatorID": "40401902",
+    "OperatorID": "42011922",
     "Description": "",
     "CarParkType": 255,
     "ParkingGuideType": 1,
@@ -526,17 +524,17 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 24.73145,
-     "PositionLon": 121.76353
+     "PositionLat": 24.673039249082,
+     "PositionLon": 121.773296550214
     },
-    "Address": "宜蘭市縣政北路1號",
+    "Address": "羅東鎮南昌里清潭路33號",
     "FareDescription": "未知",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
-    "LiveOccuppancyAvailable": 0,
-    "EVRechargingAvailable": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
