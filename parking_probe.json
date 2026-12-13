@@ -1,6 +1,6 @@
 {
  "Taipei": {
-  "live": 1186,
+  "live": 1157,
   "records": 0,
   "kept": 0,
   "cors": "*",
@@ -94,14 +94,14 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "04P0C0029C",
+    "CarParkID": "08P0C0007A",
     "CarParkName": {
-     "Zh_tw": "西區-觀旅局-草悟廣場地下P"
+     "Zh_tw": "北屯區-公所-北屯區公所P"
     },
     "CarParkShortName": {},
-    "OperatorID": "86517413",
-    "Description": "(110)中市交停規證字第021號，自2021年1月25日至2036年1月24日止，臺中市政府觀光旅遊局委外台灣聯通停車場開發股份有限公司運營(契約起迄：115.01.01~118.12.31)。",
-    "CarParkType": 3,
+    "OperatorID": "80682490",
+    "Description": "(109)中市交停規證字第129號，自2020年12月17日至2035年12月16日止，公所委外歐特儀股份有限公司運營(契約起迄：113.01.01~115.12.31)。",
+    "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
      255
@@ -113,21 +113,21 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.149433,
-     "PositionLon": 120.664755
+     "PositionLat": 24.18269,
+     "PositionLon": 120.6864
     },
-    "Address": "403台中市西區英才路534號",
-    "FareDescription": "汽車：12:00-20:00每小時40元，20:00-12:00每小時30元。\r\n機車：每次30元",
+    "Address": "臺中市北屯區崇德路三段10號旁空地",
+    "FareDescription": "10元/半小時。『符合身心障礙者使用之車輛停車優惠』",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
+    "WheelchairAccessible": 0,
     "OvernightPermitted": 0,
     "TicketMachine": 0,
     "Toilet": 0,
@@ -158,38 +158,38 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "81290514",
+    "CarParkID": "40856918",
     "CarParkName": {
-     "Zh_tw": "東橋八街停車場"
+     "Zh_tw": "廣二機車停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "80304384",
-    "Description": "平面停車場小型車91格（含身心障礙車2格、婦幼車格2格及綠能車位5格）",
+    "OperatorID": "50822121",
+    "Description": "平面式機車格(含身心障礙停車位8格、綠能車位4格)。",
     "CarParkType": 1,
-    "ParkingGuideType": 2,
+    "ParkingGuideType": 1,
     "ParkingTypes": [
-     2
+     4
     ],
     "ParkingSiteTypes": [
-     20
+     7
     ],
     "ChargeTypes": [
-     1
+     2
     ],
     "CarParkPosition": {
-     "PositionLat": 23.02071,
-     "PositionLon": 120.23356
+     "PositionLat": 22.97435,
+     "PositionLon": 120.21991
     },
-    "Address": "臺南市永康區東橋八街58號旁空地停車場",
-    "FareDescription": "計時20元/時，12小時內最高120元",
+    "Address": "台南市東區中華東路3段380巷西側",
+    "FareDescription": "計次20元/次，隔夜停放次日重新計次收費。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
+    "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
@@ -203,7 +203,7 @@
     "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
+    "SecurityGuard": 1,
     "Supervision": 1,
     "City": "Tainan",
     "CityCode": "TNN"
@@ -226,41 +226,42 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE11305",
+    "CarParkID": "KEE12111",
     "CarParkName": {
-     "Zh_tw": "基隆東岸停車場"
+     "Zh_tw": "65高地停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "93724769",
-    "Description": "地下小型車666格(含身心障礙停車位14格,婦幼停車位14格)",
-    "CarParkType": 3,
-    "ParkingGuideType": 2,
+    "OperatorID": "52492792",
+    "Description": "平面小型車33格",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
     "ParkingTypes": [
-     4
+     1,
+     2
     ],
     "ParkingSiteTypes": [
-     4,
-     21
+     8,
+     10
     ],
     "ChargeTypes": [
-     1
+     2
     ],
     "CarParkPosition": {
-     "PositionLat": 25.13041,
-     "PositionLon": 121.74374
+     "PositionLat": 25.14506,
+     "PositionLon": 121.79856
     },
-    "Address": "基隆市仁愛區仁二路236號B1-B4",
+    "Address": "基隆市中正區長潭段168-9地號",
     "ImageURLs": [
      ""
     ],
-    "FareDescription": "小型車每小時30元，機車當日每次20元。",
+    "FareDescription": "小型車平日當日每次50元、假日當日每次100元。",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
+    "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
-    "MonthlyTicketAvailable": 1,
+    "EVRechargingAvailable": 0,
+    "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
@@ -277,7 +278,6 @@
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 1,
     "Supervision": 1,
-    "SupervisionType": 1,
     "City": "Keelung",
     "CityCode": "KEE"
    }
@@ -308,19 +308,19 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "yun12014",
+    "CarParkID": "yun12015",
     "CarParkName": {
-     "Zh_tw": "DS Parking東燊停車場(國民運動中心旁)"
+     "Zh_tw": "DS Parking東燊停車場(國民運動中心莊敬路)"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "1120600008-1",
+    "CarParkRegNo": "1120600011-1",
     "OperatorID": "08772486",
     "Description": "平面停車場",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     2,
-     4
+     4,
+     2
     ],
     "ParkingSiteTypes": [
      6,
@@ -330,10 +330,10 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.702575,
-     "PositionLon": 120.543858
+     "PositionLat": 23.703273,
+     "PositionLon": 120.54337
     },
-    "Address": "雲林縣斗六市公正街195巷47號",
+    "Address": "640雲林縣斗六市公正街195巷2號",
     "FareDescription": "平日 10元/30分，最高收費120元\r\n假日 15元/30分，最高收費150元",
     "SpecialOfferDescription": "前10分鐘免費",
     "IsFreeParkingOutOfHours": 0,
@@ -386,13 +386,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "61",
+    "CarParkID": "12",
     "CarParkName": {
-     "Zh_tw": "五峰旗停車場"
+     "Zh_tw": "宜蘭轉運站停車場"
     },
     "CarParkShortName": {},
     "CarParkRegNo": "\r\n      ",
-    "OperatorID": "40401902",
+    "OperatorID": "70810572",
     "Description": "",
     "CarParkType": 255,
     "ParkingGuideType": 1,
@@ -406,10 +406,10 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 24.829934677596,
-     "PositionLon": 121.752030849854
+     "PositionLat": 24.7520985121134,
+     "PositionLon": 121.758603793796
     },
-    "Address": "宜蘭縣礁溪鄉得石新段643地號",
+    "Address": "宜蘭市東村段32-7、41-5等2筆地號",
     "FareDescription": "未知",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
@@ -451,38 +451,44 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "A00033",
+    "CarParkID": "A00031",
     "CarParkName": {
-     "Zh_tw": "花蓮民生停車場"
+     "Zh_tw": " 東芥東大門停車場"
     },
     "CarParkShortName": {
-     "Zh_tw": "花蓮民生停車場營業所"
+     "Zh_tw": " 東芥東大門停車場"
     },
-    "CarParkRegNo": "花縣停車場110登字第001號",
-    "OperatorID": "HUA70369154",
-    "Description": "平面式小型車25格（含身障1格、婦幼1格）",
+    "CarParkRegNo": "花縣停車場109登字第017號",
+    "OperatorID": "HUA85056975",
+    "Description": "平面式161個停車位",
     "CarParkType": 1,
     "ParkingGuideType": 1,
-    "ParkingTypes": [],
-    "ParkingSiteTypes": [],
-    "Telephone": "(03)8310734",
-    "EmergencyPhone": "",
+    "ParkingTypes": [
+     4
+    ],
+    "ParkingSiteTypes": [
+     10,
+     21
+    ],
+    "ChargeTypes": [
+     1,
+     3
+    ],
+    "Telephone": "(03)8527733",
     "CarParkPosition": {
-     "PositionLat": 23.975330352783203,
-     "PositionLon": 121.60730743408203
+     "PositionLat": 23.972890853881836,
+     "PositionLon": 121.60970306396484
     },
-    "Email": "development@youparking.com.tw",
-    "Address": "花蓮市南京街221號旁空地停車場",
-    "WebURL": "https://www.youparking.com.tw/parking-detail.php?id=501",
-    "FareDescription": "計時40元/時；月租2000元/月",
+    "Email": "f0937977187@hotmail.com",
+    "Address": "花蓮縣花蓮市重慶路480號",
+    "FareDescription": "平日40元/時、假日60元/時",
     "IsFreeParkingOutOfHours": 0,
-    "VehicleRestriction": "只允許小型車停放",
-    "IsPublic": 0,
+    "IsPublic": 1,
     "IsMotorcycle": 0,
-    "OperationType": 3,
+    "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
+    "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
@@ -494,13 +500,11 @@
     "Shop": 0,
     "Gated": 0,
     "Lighting": 1,
-    "SecureParking": 1,
+    "SecureParking": 0,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
     "Supervision": 1,
-    "SupervisionType": 1,
-    "LandMark": "花蓮南京街郵局",
     "City": "HualienCounty",
     "CityCode": "HUA"
    }
