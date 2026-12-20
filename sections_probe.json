@@ -1,84 +1,47 @@
 {
  "Freeway": {
-  "sections": 464,
-  "shapes": 465,
-  "kept": 443,
-  "cors": "*",
-  "sample_section": [
-   {
-    "SectionID": "0001",
-    "LinkIDs": [
-     {
-      "LinkID": "0000100000000C"
-     },
-     {
-      "LinkID": "0000100000040C"
-     },
-     {
-      "LinkID": "0000100000080C"
-     },
-     {
-      "LinkID": "0000100000110C"
-     }
-    ],
-    "SubAuthorityCode": "NFB-NR",
-    "SectionName": "國道1號(基隆端到基隆)",
-    "RoadID": "000010",
-    "RoadName": "國道1號",
-    "RoadClass": 0,
-    "RoadDirection": "S",
-    "RoadSection": {
-     "Start": "基隆端",
-     "End": "基隆"
-    },
-    "SectionLength": 1.1,
-    "SectionMile": {
-     "StartKM": "0K+000",
-     "EndKM": "1K+100"
-    },
-    "SpeedLimit": 100
-   }
-  ],
-  "sample_shape": {
-   "SectionID": "0001",
-   "Geometry": "LINESTRING(121.73528 25.12235,121.73513 25.12219,121.73512 25.12218,121.73511 25.12216,121.73510 25.12215,121.73508 25.12214,121.73507 25.12212,121.73505 25.12210,121.73503 25.12207,121.73501 25.12206,121.73496 25.12200,121.73489 25.12192,121.73479 25.12181,121.73476 25.12178,121.73473 25.12175,121.73471 25.12173,121.73418 25.12116,121.73306 25.11993,121.73270 25.11961,121.73264 25.11955,121.73231 25.11923,121.73200 25.11895,121.73172 25.11870,121.73100 25.11812,121.73013 25.11737,121.72996 25.11721,121.72938 25.11657,121.72913 25.11628,121.72887 25.11593,121.72885 25.11592,121.72880 25.11585,121.72880 25.11584,121.72852 25.11542,121.72827 25.11500,121.72813 25.11478,121.72811 25.11474,121.72809 25.11470,121.72807 25.11468,121.72806 25.11465)"
-  }
+  "error": "too many requests"
  },
  "Highway": {
-  "sections": 6828,
-  "shapes": 6834,
-  "kept": 1134,
+  "error": "too many requests"
+ },
+ "Taipei": {
+  "sections": 818,
+  "shapes": 818,
+  "kept": 217,
   "cors": "*",
   "sample_section": [
    {
-    "SectionID": "BB10020000K000000K150",
+    "SectionID": "L_2000100000020A",
     "LinkIDs": [
      {
-      "LinkID": "3001020000000B"
+      "LinkID": "2000100000020A"
      }
     ],
-    "SectionName": "台10乙線_0K+0~0K+150",
-    "RoadID": "300102",
-    "RoadName": "台10乙線",
-    "RoadClass": 3,
-    "RoadDirection": "E",
+    "SectionName": "水源快速道路(94RFPDSV到957WPDN7)",
+    "RoadID": "200010",
+    "RoadName": "水源快速道路",
+    "RoadClass": 2,
+    "RoadDirection": "SE",
     "RoadSection": {
-     "Start": "台10乙線",
-     "End": "台10乙線"
+     "Start": "94RFPDSV",
+     "End": "957WPDN7"
     },
-    "SectionMile": {
-     "StartKM": "0K+0",
-     "EndKM": "0K+150"
+    "SectionLength": 0.5169,
+    "SectionStart": {
+     "PositionLat": 25.017775,
+     "PositionLon": 121.49366
+    },
+    "SectionEnd": {
+     "PositionLat": 25.016405,
+     "PositionLon": 121.49824
     }
    }
   ],
   "sample_shape": {
-   "SectionID": "1006100108060O",
-   "Geometry": "LINESTRING(120.91478 24.77879,120.91479 24.77889,120.91482 24.77901,120.91520 24.78134,120.91530 24.78182,120.91533 24.78196)"
+   "SectionID": "L_2000100000020A",
+   "Geometry": "LINESTRING(121.49367 25.01778,121.49405 25.01735,121.49415 25.01725,121.49426 25.01717,121.4944 25.01706,121.49455 25.01696,121.49464 25.0169,121.49478 25.01683,121.49491 25.01676,121.49503 25.01671,121.49515 25.01666,121.49522 25.01664,121.49542 25.01658,121.49543 25.01657,121.49552 25.01655,121.49557 25.01654,121.49558 25.01654,121.49561 25.01653,121.49563 25.01652,121.49565 25.01652,121.4957 25.0165,121.49571 25.0165,121.49574 25.01649,121.49581 25.01647,121.49591 25.01645,121.49592 25.01645,121.49611 25.0164,121.49632 25.01636,121.49651 25.01631,121.49661 25.0163,121.49674 25.01628,121.49691 25.01627,121.49703 25.01626,121.4972 25.01626,121.49736 25.01627,121.49746 25.01627,121.4976 25.01629,121.49776 25.0163,121.49786 25.01632,121.49806 25.01636,121.49824 25.01641)"
   }
- },
- "Taipei": {
-  "error": "too many requests"
  },
  "NewTaipei": {
   "error": "HTTP Error 400: Bad Request"
@@ -90,29 +53,29 @@
   "cors": "*",
   "sample_section": [
    {
-    "SectionID": "L_6350600000000H",
+    "SectionID": "L_6350570600010H",
     "LinkIDs": [
      {
-      "LinkID": "6350600000000H"
+      "LinkID": "6350570600010H"
      }
     ],
-    "SectionName": "三民路三段(民權路到中正路)",
-    "RoadID": "635060H",
-    "RoadName": "三民路三段",
+    "SectionName": "三民路二段(三民路二段到民生路)",
+    "RoadID": "635057H",
+    "RoadName": "三民路二段",
     "RoadClass": 6,
-    "RoadDirection": "N",
+    "RoadDirection": "W",
     "RoadSection": {
-     "Start": "8JDNPBM0",
-     "End": "8JHLPBP9"
+     "Start": "8K36PBWQ",
+     "End": "8JQ3PBTM"
     },
-    "SectionLength": 0.1454,
+    "SectionLength": 0.3696,
     "SectionStart": {
-     "PositionLat": 24.99808,
-     "PositionLon": 121.30724
+     "PositionLat": 25.000883,
+     "PositionLon": 121.31407
     },
     "SectionEnd": {
-     "PositionLat": 24.998735,
-     "PositionLon": 121.308495
+     "PositionLat": 24.999996,
+     "PositionLon": 121.31055
     }
    }
   ],
@@ -452,9 +415,9 @@
  "live_Freeway": {
   "cors": "*",
   "sample": {
-   "UpdateTime": "2026-12-14T04:43:09+08:00",
+   "UpdateTime": "2026-12-21T04:21:24+08:00",
    "UpdateInterval": 60,
-   "SrcUpdateTime": "2026-12-14T04:41:00+08:00",
+   "SrcUpdateTime": "2026-12-21T04:19:00+08:00",
    "SrcUpdateInterval": 60,
    "AuthorityCode": "NFB",
    "LinkVersion": "25.06.1",
@@ -476,7 +439,7 @@
       }
      ],
      "TravelTime": 52,
-     "TravelSpeed": 72,
+     "TravelSpeed": 73,
      "CongestionLevelID": "A",
      "CongestionLevel": "2",
      "DataSources": {
@@ -488,7 +451,7 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
+     "DataCollectTime": "2026-12-21T04:22:00+08:00"
     },
     {
      "SectionID": "0003",
@@ -509,8 +472,8 @@
        "LinkID": "0000100000260C"
       }
      ],
-     "TravelTime": 58,
-     "TravelSpeed": 91,
+     "TravelTime": 62,
+     "TravelSpeed": 82,
      "CongestionLevelID": "A",
      "CongestionLevel": "1",
      "DataSources": {
@@ -522,7 +485,7 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
+     "DataCollectTime": "2026-12-21T04:22:00+08:00"
     },
     {
      "SectionID": "0005",
@@ -544,7 +507,7 @@
       }
      ],
      "TravelTime": 90,
-     "TravelSpeed": 94,
+     "TravelSpeed": 93,
      "CongestionLevelID": "A",
      "CongestionLevel": "1",
      "DataSources": {
@@ -556,7 +519,7 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
+     "DataCollectTime": "2026-12-21T04:22:00+08:00"
     }
    ]
   }
@@ -564,22 +527,22 @@
  "live_Highway": {
   "cors": "*",
   "sample": {
-   "UpdateTime": "2026-12-14T04:44:09+08:00",
+   "UpdateTime": "2026-12-21T04:22:24+08:00",
    "UpdateInterval": 60,
-   "SrcUpdateTime": "2026-12-14T04:42:35+08:00",
+   "SrcUpdateTime": "2026-12-21T04:20:35+08:00",
    "SrcUpdateInterval": 60,
    "AuthorityCode": "THB",
    "LinkVersion": "23.09.1",
    "LiveTraffics": [
     {
-     "SectionID": "3000900007579G",
+     "SectionID": "1006100116840N",
      "LinkIDs": [
       {
-       "LinkID": "3000900007579G"
+       "LinkID": "1006100116840N"
       }
      ],
-     "TravelTime": 26,
-     "TravelSpeed": 60,
+     "TravelTime": 24,
+     "TravelSpeed": 90,
      "CongestionLevelID": "D",
      "CongestionLevel": "1",
      "DataSources": {
@@ -591,18 +554,18 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:43:34+08:00"
+     "DataCollectTime": "2026-12-21T04:21:35+08:00"
     },
     {
-     "SectionID": "3000900127531U",
+     "SectionID": "3000200113705G",
      "LinkIDs": [
       {
-       "LinkID": "3000900127531U"
+       "LinkID": "3000200113705G"
       }
      ],
-     "TravelTime": 26,
-     "TravelSpeed": 70,
-     "CongestionLevelID": "B",
+     "TravelTime": 17,
+     "TravelSpeed": 58,
+     "CongestionLevelID": "D",
      "CongestionLevel": "1",
      "DataSources": {
       "HasHistorical": 0,
@@ -613,19 +576,19 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:43:34+08:00"
+     "DataCollectTime": "2026-12-21T04:21:35+08:00"
     },
     {
-     "SectionID": "3000210002449A",
+     "SectionID": "1006100104700H",
      "LinkIDs": [
       {
-       "LinkID": "3000210002449A"
+       "LinkID": "1006100104700H"
       }
      ],
-     "TravelTime": 1,
-     "TravelSpeed": -99,
+     "TravelTime": 32,
+     "TravelSpeed": 100,
      "CongestionLevelID": "D",
-     "CongestionLevel": "0",
+     "CongestionLevel": "1",
      "DataSources": {
       "HasHistorical": 0,
       "HasVD": 1,
@@ -635,88 +598,12 @@
       "HasCVP": 0,
       "HasOthers": 0
      },
-     "DataCollectTime": "2026-12-14T04:43:34+08:00"
+     "DataCollectTime": "2026-12-21T04:21:35+08:00"
     }
    ]
   }
  },
  "live_Taipei": {
-  "cors": "*",
-  "sample": {
-   "UpdateTime": "2026-12-14T04:44:09+08:00",
-   "UpdateInterval": 60,
-   "SrcUpdateTime": "2026-12-14T04:42:30+08:00",
-   "SrcUpdateInterval": 60,
-   "AuthorityCode": "TPE",
-   "LinkVersion": "25.12.1",
-   "LiveTraffics": [
-    {
-     "SectionID": "L_2000100000020A",
-     "LinkIDs": [
-      {
-       "LinkID": "2000100000020A"
-      }
-     ],
-     "TravelTime": 26,
-     "TravelSpeed": 71,
-     "CongestionLevelID": "RoadClass2_default",
-     "CongestionLevel": "1",
-     "DataSources": {
-      "HasHistorical": 0,
-      "HasVD": 1,
-      "HasAVI": 0,
-      "HasETAG": 0,
-      "HasGVP": 0,
-      "HasCVP": 0,
-      "HasOthers": 0
-     },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
-    },
-    {
-     "SectionID": "L_2000100000090A",
-     "LinkIDs": [
-      {
-       "LinkID": "2000100000090A"
-      }
-     ],
-     "TravelTime": 0,
-     "TravelSpeed": 0,
-     "CongestionLevelID": "RoadClass2_default",
-     "CongestionLevel": "0",
-     "DataSources": {
-      "HasHistorical": 0,
-      "HasVD": 0,
-      "HasAVI": 0,
-      "HasETAG": 0,
-      "HasGVP": 0,
-      "HasCVP": 0,
-      "HasOthers": 0
-     },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
-    },
-    {
-     "SectionID": "L_2000100000120A",
-     "LinkIDs": [
-      {
-       "LinkID": "2000100000120A"
-      }
-     ],
-     "TravelTime": 50,
-     "TravelSpeed": 58,
-     "CongestionLevelID": "RoadClass2_default",
-     "CongestionLevel": "4",
-     "DataSources": {
-      "HasHistorical": 0,
-      "HasVD": 1,
-      "HasAVI": 0,
-      "HasETAG": 0,
-      "HasGVP": 0,
-      "HasCVP": 0,
-      "HasOthers": 0
-     },
-     "DataCollectTime": "2026-12-14T04:42:00+08:00"
-    }
-   ]
-  }
+  "error": "too many requests"
  }
 }
