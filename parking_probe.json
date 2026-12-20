@@ -1,15 +1,70 @@
 {
  "Taipei": {
-  "live": 1173,
-  "records": 0,
-  "kept": 0,
+  "live": 1170,
+  "records": 1776,
+  "kept": 1161,
   "cors": "*",
   "sample_live": [
    "TPE0001",
    "TPE0002",
    "TPE0003"
   ],
-  "sample_park": []
+  "sample_park": [
+   {
+    "CarParkID": "TPE0842",
+    "CarParkName": {
+     "Zh_tw": "驛林交通股份有限公司南京東興場"
+    },
+    "CarParkShortName": {},
+    "OperatorID": "38645656",
+    "Description": "大型車:0格，小型車:53格(含身心障礙停車位2格)，機車:0格",
+    "CarParkType": 254,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     1
+    ],
+    "ParkingSiteTypes": [
+     17,
+     14,
+     13
+    ],
+    "ChargeTypes": [
+     1
+    ],
+    "EmergencyPhone": "0223621685",
+    "CarParkPosition": {
+     "PositionLat": 25.0512,
+     "PositionLon": 121.56428
+    },
+    "Address": "臺北市松山區南京東路5段200號地下2層",
+    "FareDescription": "小型車：計時 100元/時，停車未滿1小時以1小時計，逾1小時以上，未滿半小時以半小時計；月租 全日10,000元。",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 0,
+    "IsMotorcycle": 0,
+    "OperationType": 3,
+    "LiveOccuppancyAvailable": 0,
+    "EVRechargingAvailable": 0,
+    "MonthlyTicketAvailable": 1,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "City": "Taipei",
+    "CityCode": "TPE"
+   }
+  ]
  },
  "NewTaipei": {
   "live": 0
@@ -94,13 +149,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "17P0C0006A",
+    "CarParkID": "09P1C0004A",
     "CarParkName": {
-     "Zh_tw": "潭子區-臺鐵-頭家厝火車站附設P"
+     "Zh_tw": "豐原區-民營-Times台中豐原向陽博愛P"
     },
     "CarParkShortName": {},
-    "OperatorID": "24450981",
-    "Description": "(113)中市交停規證字第246號，自2024年10月22日至2029年10月14日止，宜舍企業股份有限公司運營。",
+    "OperatorID": "28858068",
+    "Description": "(111)中市交停規證字第064號(更一)，自2022年9月1日至2026年8月31日止，台灣普客二四股份有限公司運營。",
     "CarParkType": 1,
     "ParkingGuideType": 255,
     "ParkingTypes": [
@@ -113,21 +168,21 @@
      255
     ],
     "CarParkPosition": {
-     "PositionLat": 24.19635,
-     "PositionLon": 120.70399
+     "PositionLat": 24.25188,
+     "PositionLon": 120.72179
     },
-    "Address": "臺中市潭子區頭家東里14鄰頭張東路43巷8號",
-    "FareDescription": "汽車：30元/半小時，當日當次最高200元時。機車:20元/次。汽車月票4,000元；機車月票350元。",
+    "Address": "臺中市豐原區向陽路30號旁空地",
+    "FareDescription": "平日100元/小時、假日120元/小時",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
+    "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
+    "WheelchairAccessible": 0,
     "OvernightPermitted": 0,
     "TicketMachine": 0,
     "Toilet": 0,
@@ -158,52 +213,52 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "61543240",
+    "CarParkID": "47941279",
     "CarParkName": {
-     "Zh_tw": "小東社宅地下停車場"
+     "Zh_tw": "永華停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "50822121",
-    "Description": "小型車339格(含身心障礙停車格7格、婦幼車格8格)。",
-    "CarParkType": 3,
+    "OperatorID": "12745271",
+    "Description": "立體式小型車46格(含身心障礙1格、婦幼車格1格及綠能車位1格)。",
+    "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     2
+     4
     ],
     "ParkingSiteTypes": [
-     20
+     4
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 23.00311,
-     "PositionLon": 120.21361
+     "PositionLat": 22.99023,
+     "PositionLon": 120.17208
     },
-    "Address": "臺南市北區北門路2段122號地下停車場",
-    "FareDescription": "計時30元/時",
+    "Address": "台南市安平區永華路2段701號後方停車場",
+    "FareDescription": "",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
+    "IsPublic": 0,
     "IsMotorcycle": 0,
-    "OperationType": 1,
+    "OperationType": 3,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
+    "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
-    "TicketMachine": 1,
-    "Toilet": 1,
+    "TicketMachine": 0,
+    "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
+    "Gated": 1,
     "Lighting": 1,
     "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
+    "SecurityGuard": 0,
     "Supervision": 1,
     "City": "Tainan",
     "CityCode": "TNN"
@@ -211,7 +266,6 @@
   ]
  },
  "Kaohsiung": {
-  "live": 730,
   "error": "too many requests"
  },
  "Keelung": {
@@ -226,59 +280,60 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KEE11303",
+    "CarParkID": "KEE12109",
     "CarParkName": {
-     "Zh_tw": "南榮公墓殯儀館停車場"
+     "Zh_tw": "濱海遊憩區停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "92571049",
-    "Description": "計時收費 : 一小時30元 , 月租2500元",
+    "OperatorID": "52492792",
+    "Description": "平面式小型車60格",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     255
+     1,
+     3,
+     2
     ],
     "ParkingSiteTypes": [
-     255
+     10,
+     255,
+     8
     ],
     "ChargeTypes": [
-     3,
-     1
+     2
     ],
-    "EmergencyPhone": "0224281210",
     "CarParkPosition": {
-     "PositionLat": 25.11273,
-     "PositionLon": 121.7406
+     "PositionLat": 25.13648,
+     "PositionLon": 121.80204
     },
-    "Address": "基隆市仁愛區南榮路509巷2號",
+    "Address": "基隆市中正區長潭段513地號",
     "ImageURLs": [
      ""
     ],
-    "FareDescription": "小型車每小時30元。",
+    "FareDescription": "小型車平日每小時20元、假日每小時50元。",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
+    "IsPublic": 0,
     "IsMotorcycle": 0,
-    "OperationType": 3,
-    "LiveOccuppancyAvailable": 0,
-    "EVRechargingAvailable": 1,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
-    "OvernightPermitted": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
     "TicketMachine": 0,
-    "Toilet": 0,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
+    "Gated": 1,
     "Lighting": 1,
     "SecureParking": 0,
-    "TicketOffice": 1,
+    "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 1,
     "Supervision": 1,
-    "LandMark": "0",
     "City": "Keelung",
     "CityCode": "KEE"
    }
@@ -382,13 +437,13 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "19",
+    "CarParkID": "48",
     "CarParkName": {
-     "Zh_tw": "宜蘭新月站停車場"
+     "Zh_tw": "豆腐岬風景區停車場"
     },
     "CarParkShortName": {},
     "CarParkRegNo": "\r\n      ",
-    "OperatorID": "84611103",
+    "OperatorID": "56554778",
     "Description": "",
     "CarParkType": 255,
     "ParkingGuideType": 1,
@@ -402,10 +457,10 @@
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 24.75337,
-     "PositionLon": 121.75025
+     "PositionLat": 24.585026,
+     "PositionLon": 121.872193
     },
-    "Address": "宜蘭市民權路2段27號",
+    "Address": "宜蘭縣蘇澳鎮南安段2261、2261-1、2261-2等3筆地號",
     "FareDescription": "未知",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
@@ -518,6 +573,53 @@
   "live": 0
  },
  "filter_test": {
-  "error": "HTTP Error 400: Bad Request"
+  "asked": [
+   "TPE0120",
+   "TPE0579"
+  ],
+  "got": [
+   {
+    "CarParkID": "TPE0120",
+    "TotalSpaces": 151,
+    "AvailableSpaces": 53,
+    "Availabilities": [
+     {
+      "SpaceType": 1,
+      "NumberOfSpaces": 151,
+      "AvailableSpaces": 53
+     },
+     {
+      "SpaceType": 7,
+      "NumberOfSpaces": 3,
+      "AvailableSpaces": 2
+     },
+     {
+      "SpaceType": 9,
+      "NumberOfSpaces": 3,
+      "AvailableSpaces": 1
+     }
+    ],
+    "ServiceStatus": 1,
+    "FullStatus": 0,
+    "ChargeStatus": 1,
+    "DataCollectTime": "2026-12-21T07:46:01+08:00"
+   },
+   {
+    "CarParkID": "TPE0579",
+    "TotalSpaces": 17,
+    "AvailableSpaces": 9,
+    "Availabilities": [
+     {
+      "SpaceType": 1,
+      "NumberOfSpaces": 17,
+      "AvailableSpaces": 9
+     }
+    ],
+    "ServiceStatus": 1,
+    "FullStatus": 0,
+    "ChargeStatus": 1,
+    "DataCollectTime": "2026-12-21T07:43:56+08:00"
+   }
+  ]
  }
 }
