@@ -1,8 +1,8 @@
 {
  "Taipei": {
-  "live": 1179,
+  "live": 1172,
   "records": 1775,
-  "kept": 1166,
+  "kept": 1159,
   "cors": "*",
   "sample_live": [
    "TPE0001",
@@ -11,40 +11,40 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "TPE1573",
+    "CarParkID": "TPE0378U05",
     "CarParkName": {
-     "Zh_tw": "Times新生南路一段"
+     "Zh_tw": "建國南路高架橋下E區"
     },
     "CarParkShortName": {},
-    "OperatorID": "28858068",
-    "Description": "大型車:0格，小型車:3格(含身心障礙停車位1格)，機車:0格",
+    "OperatorID": "28371994",
+    "Description": "大型車:0格，小型車:52格(含身心障礙停車位1格，孕婦、育有六歲以下兒童停車位1格)，機車:0格",
     "CarParkType": 254,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      1
     ],
     "ParkingSiteTypes": [
-     13,
      14,
+     13,
      17
     ],
     "ChargeTypes": [
      1
     ],
-    "EmergencyPhone": "0800-88-8924；2504-6098",
+    "EmergencyPhone": "2655-0818",
     "CarParkPosition": {
-     "PositionLat": 25.03413,
-     "PositionLon": 121.53428
+     "PositionLat": 25.03477,
+     "PositionLon": 121.5381
     },
-    "Address": "臺北市大安區新生南路1段165巷10號旁",
-    "FareDescription": "計時：200元/時，停車未滿1小時以1小時計，逾1小時以上者，未滿半小時以半小時計。",
+    "Address": "臺北市大安區建國南路橋下(信義路)",
+    "FareDescription": "計時：機車10元/時，當日單次停車最高收費上限20元/次，隔日另計，以00時為基準，停車全程以半小時計，小型車（含大型重型機車）：A區至H區 30元/時(0730-2130)、10元/時(2130-0730)。I區 2小時內40元/時，第3小時起50元/時(0730-2130)、10元/時(2130-0730)，全程以半小時計費。月租：小型車全日4,800元/月，小型車平日月票3,000元/月(限",
     "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 0,
+    "IsPublic": 1,
     "IsMotorcycle": 0,
-    "OperationType": 3,
+    "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 0,
+    "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
@@ -216,32 +216,34 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KHB00042",
+    "CarParkID": "KHB00995",
     "CarParkName": {
-     "Zh_tw": "Times高雄民生中華計時停車場"
+     "Zh_tw": "亞柏會舘停車場"
     },
     "CarParkShortName": {},
-    "CarParkRegNo": "停2857",
-    "OperatorID": "28858068",
-    "Description": "小型車20格",
+    "CarParkRegNo": "停6328",
+    "OperatorID": "04230623",
+    "Description": "平面小型車19格",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
-     4
+     2
     ],
     "ParkingSiteTypes": [
-     20
+     20,
+     4,
+     254
     ],
     "ChargeTypes": [
      3,
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 22.62549,
-     "PositionLon": 120.2968
+     "PositionLat": 22.56479,
+     "PositionLon": 120.36112
     },
-    "Address": "高雄市前金區中華三路65-5號旁",
-    "FareDescription": "1.計時收費：每半小時50元(當日連續停放最高收費500元)。2.月租收費：每月4000元。",
+    "Address": "高雄市小港區學府路113號室外地面層",
+    "FareDescription": "計時收費：每半小時30元(當日連續停放最高收費300元）。月租收費：每月3,000元。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
@@ -253,18 +255,19 @@
     "ReservationAvailable": 0,
     "WheelchairAccessible": 0,
     "OvernightPermitted": 1,
-    "TicketMachine": 1,
+    "TicketMachine": 0,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
+    "Gated": 1,
     "Lighting": 1,
     "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
-    "Supervision": 0,
+    "Supervision": 1,
+    "SupervisionType": 1,
     "City": "Kaohsiung",
     "CityCode": "KHH"
    }
@@ -310,30 +313,34 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "PT0009",
+    "CarParkID": "PT0008",
     "CarParkName": {
-     "Zh_tw": "屏菸1936文化基地立體停車場"
+     "Zh_tw": "信義路立體停車場"
     },
     "CarParkShortName": {},
     "OperatorID": "PIF80738683",
-    "Description": "小型車323格(含婦幼12格，身障7格，電動樁4格)",
+    "Description": "立體式五樓總車位225格",
     "CarParkType": 2,
-    "ParkingGuideType": 1,
-    "ParkingTypes": [],
-    "ParkingSiteTypes": [],
+    "ParkingGuideType": 2,
+    "ParkingTypes": [
+     4
+    ],
+    "ParkingSiteTypes": [
+     7
+    ],
     "ChargeTypes": [
      1
     ],
-    "Telephone": "087324313",
+    "Telephone": "0800-779-979",
     "CarParkPosition": {
-     "PositionLat": 22.66213035583496,
-     "PositionLon": 120.50489807128906
+     "PositionLat": 22.675519943237305,
+     "PositionLon": 120.4883804321289
     },
-    "Email": "miruai0925199627@gmail.com",
-    "Address": "屏東縣屏東市菸廠路3號",
-    "FareDescription": "計時:每小時20元當日最高100元",
+    "Email": "goyun168@yahoo.com.tw",
+    "Address": "屏東縣屏東市信義路116號",
+    "FareDescription": "一小時收費20元，平日停車當日優惠上限100元、假日160元",
     "IsFreeParkingOutOfHours": 0,
-    "VehicleRestriction": "限高2.1小型車，大型車不可停",
+    "VehicleRestriction": "允許小客車及小客貨車停放",
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
@@ -342,20 +349,21 @@
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
-    "OvernightPermitted": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
     "TicketMachine": 0,
-    "Toilet": 0,
+    "Toilet": 1,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 0,
-    "Lighting": 0,
-    "SecureParking": 0,
+    "Gated": 1,
+    "Lighting": 1,
+    "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
-    "Supervision": 0,
+    "Supervision": 1,
+    "SupervisionType": 1,
     "City": "PingtungCounty",
     "CityCode": "PIF"
    }
@@ -377,59 +385,60 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "A00043",
+    "CarParkID": "A00031",
     "CarParkName": {
-     "Zh_tw": "中山明智停車場"
+     "Zh_tw": " 東芥東大門停車場"
     },
-    "CarParkShortName": {},
-    "CarParkRegNo": "花縣停車場109登字第015號",
-    "OperatorID": "HUA85051937",
-    "Description": "平面式：汽車53格",
+    "CarParkShortName": {
+     "Zh_tw": " 東芥東大門停車場"
+    },
+    "CarParkRegNo": "花縣停車場109登字第017號",
+    "OperatorID": "HUA85056975",
+    "Description": "平面式161個停車位",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      4
     ],
     "ParkingSiteTypes": [
-     20,
-     254
+     10,
+     21
     ],
     "ChargeTypes": [
      1,
      3
     ],
-    "Telephone": "(03)8246672",
-    "EmergencyPhone": "0968113318",
+    "Telephone": "(03)8527733",
     "CarParkPosition": {
-     "PositionLat": 23.984699249267578,
-     "PositionLon": 121.60347747802734
+     "PositionLat": 23.972890853881836,
+     "PositionLon": 121.60970306396484
     },
-    "Email": "yahu66@hl.com.tw",
-    "Address": "花蓮市中山路與明智街口",
-    "FareDescription": "當日零點至當日晚上12點前為1日。 一、汽車：每1小時20元；30分鐘10元 。二、每日最高收費：120元 。三、月租收費：2500元",
+    "Email": "f0937977187@hotmail.com",
+    "Address": "花蓮縣花蓮市重慶路480號",
+    "FareDescription": "平日40元/時、假日60元/時",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
+    "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
+    "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
-    "TicketMachine": 1,
+    "TicketMachine": 0,
     "Toilet": 0,
     "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
-    "Gated": 1,
+    "Gated": 0,
     "Lighting": 1,
     "SecureParking": 0,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
-    "Supervision": 0,
+    "Supervision": 1,
     "City": "HualienCounty",
     "CityCode": "HUA"
    }
@@ -450,32 +459,31 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "KIN0003",
+    "CarParkID": "KIN0002",
     "CarParkName": {
-     "Zh_tw": "金城鎮公所後方"
+     "Zh_tw": "金門高中停車場"
     },
     "CarParkShortName": {},
     "OperatorID": "KIN54619682",
-    "Description": "平面停車格共212格(含身障3格)",
+    "Description": "平面停車場共141格(含身障3格)",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      4
     ],
     "ParkingSiteTypes": [
-     19,
-     254
+     11
     ],
     "ChargeTypes": [
      2
     ],
     "EmergencyPhone": "0800-779-979",
     "CarParkPosition": {
-     "PositionLat": 24.438520431518555,
-     "PositionLon": 118.32100677490234
+     "PositionLat": 24.435150146484375,
+     "PositionLon": 118.31405639648438
     },
-    "Address": "金門縣金城鎮金城鎮民生路2號",
-    "FareDescription": "計日/計次20元",
+    "Address": "金門縣金城鎮光前路94號",
+    "FareDescription": "目前免收費",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 1,
     "IsMotorcycle": 0,
@@ -498,7 +506,8 @@
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
-    "Supervision": 0,
+    "Supervision": 1,
+    "SupervisionType": 255,
     "City": "KinmenCounty",
     "CityCode": "KIN"
    }
@@ -512,41 +521,51 @@
  },
  "filter_test": {
   "asked": [
-   "TPE1573",
-   "TPE0663"
+   "TPE0378U05",
+   "TPE1694"
   ],
   "got": [
    {
-    "CarParkID": "TPE1573",
-    "TotalSpaces": 3,
-    "AvailableSpaces": 3,
+    "CarParkID": "TPE1694",
+    "TotalSpaces": 47,
+    "AvailableSpaces": 20,
     "Availabilities": [
      {
       "SpaceType": 1,
-      "NumberOfSpaces": 3,
-      "AvailableSpaces": 3
+      "NumberOfSpaces": 47,
+      "AvailableSpaces": 20
      }
     ],
     "ServiceStatus": 1,
     "FullStatus": 0,
     "ChargeStatus": 1,
-    "DataCollectTime": "2026-12-23T08:36:44+08:00"
+    "DataCollectTime": "2026-12-24T08:33:35+08:00"
    },
    {
-    "CarParkID": "TPE0663",
-    "TotalSpaces": 100,
-    "AvailableSpaces": 62,
+    "CarParkID": "TPE0378U05",
+    "TotalSpaces": 52,
+    "AvailableSpaces": 33,
     "Availabilities": [
      {
       "SpaceType": 1,
-      "NumberOfSpaces": 100,
-      "AvailableSpaces": 62
+      "NumberOfSpaces": 52,
+      "AvailableSpaces": 33
+     },
+     {
+      "SpaceType": 7,
+      "NumberOfSpaces": 1,
+      "AvailableSpaces": 1
+     },
+     {
+      "SpaceType": 9,
+      "NumberOfSpaces": 1,
+      "AvailableSpaces": 1
      }
     ],
     "ServiceStatus": 1,
     "FullStatus": 0,
     "ChargeStatus": 1,
-    "DataCollectTime": "2026-12-23T08:36:07+08:00"
+    "DataCollectTime": "2026-12-24T08:33:23+08:00"
    }
   ]
  }
