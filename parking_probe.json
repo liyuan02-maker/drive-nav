@@ -1,8 +1,8 @@
 {
  "Taipei": {
-  "live": 1168,
-  "records": 1775,
-  "kept": 1154,
+  "live": 1174,
+  "records": 1779,
+  "kept": 1160,
   "cors": "*",
   "sample_live": [
    "TPE0001",
@@ -11,39 +11,39 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "TPE0788",
+    "CarParkID": "TPE1776",
     "CarParkName": {
-     "Zh_tw": "便利停車場堤頂站"
+     "Zh_tw": "台北臨沂街停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "23959144",
-    "Description": "大型車:0格，小型車:191格(含身心障礙停車位3格)，機車:330格(含身心障礙停車位6格)，充電格位:2格",
+    "OperatorID": "84136348",
+    "Description": "大型車:0格，小型車:6格(含身心障礙停車位1格)，機車:0格",
     "CarParkType": 254,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      1
     ],
     "ParkingSiteTypes": [
-     13,
      17,
+     13,
      14
     ],
     "ChargeTypes": [
      1
     ],
-    "EmergencyPhone": "0227991001",
+    "EmergencyPhone": "24551299",
     "CarParkPosition": {
-     "PositionLat": 25.07756,
-     "PositionLon": 121.56966
+     "PositionLat": 25.03565,
+     "PositionLon": 121.52855
     },
-    "Address": "臺北市內湖區堤頂大道2段183、185號地下1至5層",
-    "FareDescription": "計時：小型車30元/時，停車全程以半小時計。月租：小型車全日5,000元/月，機車全日500元/月。",
+    "Address": "臺北市中正區臨沂街69巷8號旁空地",
+    "FareDescription": "計時：小型車80元/時，停車未滿1小時以1小時計，逾1小時以上，未滿半小時以半小時計。月租：小型車全日8,000元/月。",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 3,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 1,
+    "LiveOccuppancyAvailable": 0,
+    "EVRechargingAvailable": 0,
     "MonthlyTicketAvailable": 1,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
@@ -70,9 +70,9 @@
   "live": 0
  },
  "Taoyuan": {
-  "live": 141,
+  "live": 142,
   "records": 154,
-  "kept": 93,
+  "kept": 94,
   "cors": "*",
   "sample_live": [
    "AO0100005",
@@ -138,7 +138,68 @@
   ]
  },
  "Taichung": {
-  "error": "too many requests"
+  "live": 1150,
+  "records": 1203,
+  "kept": 1108,
+  "cors": "*",
+  "sample_live": [
+   "01P0C0001E",
+   "01P0C0002B",
+   "01P0C0004A"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "06P0C0048A",
+    "CarParkName": {
+     "Zh_tw": "西屯區-交通局-玉成(停122)P"
+    },
+    "CarParkShortName": {},
+    "OperatorID": "10927394",
+    "Description": "臺中市政府交通局自營。",
+    "CarParkType": 1,
+    "ParkingGuideType": 255,
+    "ParkingTypes": [
+     255
+    ],
+    "ParkingSiteTypes": [
+     255
+    ],
+    "ChargeTypes": [
+     255
+    ],
+    "CarParkPosition": {
+     "PositionLat": 24.177569,
+     "PositionLon": 120.618913
+    },
+    "Address": "西屯區臺灣大道四段671巷78號旁",
+    "FareDescription": "交通局免費",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 2,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 0,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "City": "Taichung",
+    "CityCode": "TXG"
+   }
+  ]
  },
  "Tainan": {
   "live": 77,
@@ -152,95 +213,30 @@
   ],
   "sample_park": [
    {
-    "CarParkID": "47911795",
+    "CarParkID": "81368744",
     "CarParkName": {
-     "Zh_tw": "崇明E37停車場"
+     "Zh_tw": "竑穗東興停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "70369154",
-    "Description": "平面式小型車28格(含身障2格，婦幼、綠能各1格)",
+    "OperatorID": "12745271",
+    "Description": "平面式小型車39 格(含身心障礙1格、婦幼車格1格及綠能車位1格)。",
     "CarParkType": 1,
     "ParkingGuideType": 1,
     "ParkingTypes": [
      4
     ],
     "ParkingSiteTypes": [
-     21
+     20
     ],
     "ChargeTypes": [
      1
     ],
     "CarParkPosition": {
-     "PositionLat": 22.97996,
-     "PositionLon": 120.21731
+     "PositionLat": 22.99118,
+     "PositionLon": 120.22881
     },
-    "Address": "臺南市東區崇明路與崇明五街口西南側",
-    "FareDescription": "計時20元/時當日，最高480元(跨日重新計費)",
-    "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
-    "IsMotorcycle": 0,
-    "OperationType": 1,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
-    "ReservationAvailable": 0,
-    "WheelchairAccessible": 1,
-    "OvernightPermitted": 1,
-    "TicketMachine": 0,
-    "Toilet": 0,
-    "Restaurant": 0,
-    "GasStation": 0,
-    "Shop": 0,
-    "Gated": 0,
-    "Lighting": 1,
-    "SecureParking": 1,
-    "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 1,
-    "Supervision": 1,
-    "City": "Tainan",
-    "CityCode": "TNN"
-   }
-  ]
- },
- "Kaohsiung": {
-  "live": 728,
-  "records": 753,
-  "kept": 728,
-  "cors": "*",
-  "sample_live": [
-   "KHA00001",
-   "KHA00002",
-   "KHA00003"
-  ],
-  "sample_park": [
-   {
-    "CarParkID": "KHB00450",
-    "CarParkName": {
-     "Zh_tw": "富國88停車場"
-    },
-    "CarParkShortName": {},
-    "CarParkRegNo": "停7547",
-    "OperatorID": "83364370",
-    "Description": "小型車116輛(含身心障礙者專用停車位3輛,孕婦及育有六歲以下兒童者停車位3輛；其中地上第三層38輛、地上第四層38輛及屋頂層40輛)。",
-    "CarParkType": 2,
-    "ParkingGuideType": 1,
-    "ParkingTypes": [
-     2
-    ],
-    "ParkingSiteTypes": [
-     5
-    ],
-    "ChargeTypes": [
-     1
-    ],
-    "CarParkPosition": {
-     "PositionLat": 22.65841,
-     "PositionLon": 120.30628
-    },
-    "Address": "富國路71號、71之1號、73號、忠言路42巷6號地上第三層、第四層及屋頂層",
-    "FareDescription": "計時收費:每半小時50元(當日連續停放最高收費500元)。月租收費：每月5,000元。",
+    "Address": "臺南市東區東興路63號旁停車場",
+    "FareDescription": "",
     "IsFreeParkingOutOfHours": 0,
     "IsPublic": 0,
     "IsMotorcycle": 0,
@@ -253,8 +249,8 @@
     "WheelchairAccessible": 1,
     "OvernightPermitted": 1,
     "TicketMachine": 0,
-    "Toilet": 1,
-    "Restaurant": 1,
+    "Toilet": 0,
+    "Restaurant": 0,
     "GasStation": 0,
     "Shop": 0,
     "Gated": 1,
@@ -264,86 +260,63 @@
     "ProhibitedForAnyHazardousMaterialLoads": 0,
     "SecurityGuard": 0,
     "Supervision": 1,
-    "SupervisionType": 1,
-    "City": "Kaohsiung",
-    "CityCode": "KHH"
+    "City": "Tainan",
+    "CityCode": "TNN"
    }
   ]
  },
+ "Kaohsiung": {
+  "live": 730,
+  "error": "too many requests"
+ },
  "Keelung": {
   "live": 87,
-  "error": "too many requests"
- },
- "Hsinchu": {
-  "live": 0
- },
- "HsinchuCounty": {
-  "live": 0
- },
- "MiaoliCounty": {
-  "live": 0
- },
- "ChanghuaCounty": {
-  "live": 0
- },
- "NantouCounty": {
-  "live": 0
- },
- "YunlinCounty": {
-  "error": "too many requests"
- },
- "Chiayi": {
-  "live": 0
- },
- "ChiayiCounty": {
-  "live": 0
- },
- "PingtungCounty": {
-  "live": 24,
-  "records": 20,
-  "kept": 2,
+  "records": 40,
+  "kept": 39,
   "cors": "*",
   "sample_live": [
-   "00293092",
-   "00502020",
-   "00502056"
+   "KEE11101",
+   "KEE11102",
+   "KEE11104"
   ],
   "sample_park": [
    {
-    "CarParkID": "PT0008",
+    "CarParkID": "KEE12111",
     "CarParkName": {
-     "Zh_tw": "信義路立體停車場"
+     "Zh_tw": "65高地停車場"
     },
     "CarParkShortName": {},
-    "OperatorID": "PIF80738683",
-    "Description": "立體式五樓總車位225格",
-    "CarParkType": 2,
-    "ParkingGuideType": 2,
+    "OperatorID": "52492792",
+    "Description": "平面小型車33格",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
     "ParkingTypes": [
-     4
-    ],
-    "ParkingSiteTypes": [
-     7
-    ],
-    "ChargeTypes": [
+     2,
      1
     ],
-    "Telephone": "0800-779-979",
+    "ParkingSiteTypes": [
+     8,
+     10
+    ],
+    "ChargeTypes": [
+     2
+    ],
     "CarParkPosition": {
-     "PositionLat": 22.675519943237305,
-     "PositionLon": 120.4883804321289
+     "PositionLat": 25.14506,
+     "PositionLon": 121.79856
     },
-    "Email": "goyun168@yahoo.com.tw",
-    "Address": "屏東縣屏東市信義路116號",
-    "FareDescription": "一小時收費20元，平日停車當日優惠上限100元、假日160元",
+    "Address": "基隆市中正區長潭段168-9地號",
+    "ImageURLs": [
+     ""
+    ],
+    "FareDescription": "小型車平日當日每次50元、假日當日每次100元。",
     "IsFreeParkingOutOfHours": 0,
-    "VehicleRestriction": "允許小客車及小客貨車停放",
-    "IsPublic": 1,
+    "IsPublic": 0,
     "IsMotorcycle": 0,
     "OperationType": 1,
     "LiveOccuppancyAvailable": 1,
     "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
+    "MonthlyTicketAvailable": 0,
     "SeasonTicketAvailable": 0,
     "ReservationAvailable": 0,
     "WheelchairAccessible": 1,
@@ -358,17 +331,163 @@
     "SecureParking": 1,
     "TicketOffice": 0,
     "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
+    "SecurityGuard": 1,
     "Supervision": 1,
-    "SupervisionType": 1,
-    "City": "PingtungCounty",
-    "CityCode": "PIF"
+    "City": "Keelung",
+    "CityCode": "KEE"
    }
   ]
  },
+ "Hsinchu": {
+  "live": 0
+ },
+ "HsinchuCounty": {
+  "live": 0
+ },
+ "MiaoliCounty": {
+  "live": 0
+ },
+ "ChanghuaCounty": {
+  "error": "too many requests"
+ },
+ "NantouCounty": {
+  "live": 0
+ },
+ "YunlinCounty": {
+  "live": 1,
+  "records": 4,
+  "kept": 1,
+  "cors": "*",
+  "sample_live": [
+   "yun12019"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "A01",
+    "CarParkName": {
+     "Zh_tw": "雲林溪加蓋停車場"
+    },
+    "CarParkShortName": {},
+    "CarParkRegNo": "1083326081-4",
+    "OperatorID": "YUN87158061",
+    "Description": "平面停車場75個(含無障礙停車位)",
+    "CarParkType": 1,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [],
+    "ParkingSiteTypes": [
+     5,
+     20,
+     19
+    ],
+    "CarParkPosition": {
+     "PositionLat": 23.706520080566406,
+     "PositionLon": 120.53692626953125
+    },
+    "Email": "ylhg30208@mail.yunlin.gov.tw",
+    "Address": "雲林縣斗六市民生南路6號",
+    "FareDescription": "每次30元",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 0,
+    "EVRechargingAvailable": 0,
+    "MonthlyTicketAvailable": 1,
+    "SeasonTicketAvailable": 1,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 1,
+    "OvernightPermitted": 1,
+    "TicketMachine": 1,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 1,
+    "Lighting": 1,
+    "SecureParking": 1,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 1,
+    "SupervisionType": 1,
+    "City": "YunlinCounty",
+    "CityCode": "YUN"
+   }
+  ]
+ },
+ "Chiayi": {
+  "live": 0
+ },
+ "ChiayiCounty": {
+  "live": 0
+ },
+ "PingtungCounty": {
+  "error": "too many requests"
+ },
  "YilanCounty": {
   "live": 72,
-  "error": "too many requests"
+  "records": 79,
+  "kept": 41,
+  "cors": "*",
+  "sample_live": [
+   "1",
+   "104",
+   "108"
+  ],
+  "sample_park": [
+   {
+    "CarParkID": "36",
+    "CarParkName": {
+     "Zh_tw": "北成國小停車場"
+    },
+    "CarParkShortName": {},
+    "CarParkRegNo": "\r\n      ",
+    "OperatorID": "66252929",
+    "Description": "",
+    "CarParkType": 255,
+    "ParkingGuideType": 1,
+    "ParkingTypes": [
+     255
+    ],
+    "ParkingSiteTypes": [
+     10
+    ],
+    "ChargeTypes": [
+     1
+    ],
+    "CarParkPosition": {
+     "PositionLat": 24.67509,
+     "PositionLon": 121.75906
+    },
+    "Address": "宜蘭縣羅東鎮北成路一段125號",
+    "FareDescription": "未知",
+    "IsFreeParkingOutOfHours": 0,
+    "IsPublic": 1,
+    "IsMotorcycle": 0,
+    "OperationType": 1,
+    "LiveOccuppancyAvailable": 1,
+    "EVRechargingAvailable": 1,
+    "MonthlyTicketAvailable": 0,
+    "SeasonTicketAvailable": 0,
+    "ReservationAvailable": 0,
+    "WheelchairAccessible": 0,
+    "OvernightPermitted": 0,
+    "TicketMachine": 0,
+    "Toilet": 0,
+    "Restaurant": 0,
+    "GasStation": 0,
+    "Shop": 0,
+    "Gated": 0,
+    "Lighting": 0,
+    "SecureParking": 0,
+    "TicketOffice": 0,
+    "ProhibitedForAnyHazardousMaterialLoads": 0,
+    "SecurityGuard": 0,
+    "Supervision": 0,
+    "City": "YilanCounty",
+    "CityCode": "ILA"
+   }
+  ]
  },
  "HualienCounty": {
   "live": 18,
@@ -444,119 +563,61 @@
   "live": 0
  },
  "KinmenCounty": {
-  "live": 4,
-  "records": 5,
-  "kept": 4,
-  "cors": "*",
-  "sample_live": [
-   "KIN0001",
-   "KIN0002",
-   "KIN0004"
-  ],
-  "sample_park": [
-   {
-    "CarParkID": "KIN0003",
-    "CarParkName": {
-     "Zh_tw": "金城鎮公所後方"
-    },
-    "CarParkShortName": {},
-    "OperatorID": "KIN54619682",
-    "Description": "平面停車格共212格(含身障3格)",
-    "CarParkType": 1,
-    "ParkingGuideType": 1,
-    "ParkingTypes": [
-     4
-    ],
-    "ParkingSiteTypes": [
-     19,
-     254
-    ],
-    "ChargeTypes": [
-     2
-    ],
-    "EmergencyPhone": "0800-779-979",
-    "CarParkPosition": {
-     "PositionLat": 24.438520431518555,
-     "PositionLon": 118.32100677490234
-    },
-    "Address": "金門縣金城鎮金城鎮民生路2號",
-    "FareDescription": "計日/計次20元",
-    "IsFreeParkingOutOfHours": 0,
-    "IsPublic": 1,
-    "IsMotorcycle": 0,
-    "OperationType": 1,
-    "LiveOccuppancyAvailable": 1,
-    "EVRechargingAvailable": 0,
-    "MonthlyTicketAvailable": 1,
-    "SeasonTicketAvailable": 1,
-    "ReservationAvailable": 0,
-    "WheelchairAccessible": 0,
-    "OvernightPermitted": 1,
-    "TicketMachine": 1,
-    "Toilet": 0,
-    "Restaurant": 0,
-    "GasStation": 0,
-    "Shop": 0,
-    "Gated": 0,
-    "Lighting": 1,
-    "SecureParking": 0,
-    "TicketOffice": 0,
-    "ProhibitedForAnyHazardousMaterialLoads": 0,
-    "SecurityGuard": 0,
-    "Supervision": 0,
-    "City": "KinmenCounty",
-    "CityCode": "KIN"
-   }
-  ]
+  "error": "too many requests"
  },
  "PenghuCounty": {
-  "error": "too many requests"
+  "live": 0
  },
  "LienchiangCounty": {
   "live": 0
  },
  "filter_test": {
   "asked": [
-   "TPE0788",
-   "TPE1045"
+   "TPE0832",
+   "TPE1941"
   ],
   "got": [
    {
-    "CarParkID": "TPE0788",
-    "TotalSpaces": 191,
-    "AvailableSpaces": 143,
+    "CarParkID": "TPE0832",
+    "TotalSpaces": 341,
+    "AvailableSpaces": 31,
     "Availabilities": [
      {
       "SpaceType": 1,
-      "NumberOfSpaces": 191,
-      "AvailableSpaces": 143
-     }
-    ],
-    "ServiceStatus": 1,
-    "FullStatus": 0,
-    "ChargeStatus": 1,
-    "DataCollectTime": "2026-12-25T08:19:49+08:00"
-   },
-   {
-    "CarParkID": "TPE1045",
-    "TotalSpaces": 42,
-    "AvailableSpaces": 29,
-    "Availabilities": [
+      "NumberOfSpaces": 341,
+      "AvailableSpaces": 31
+     },
      {
-      "SpaceType": 1,
-      "NumberOfSpaces": 42,
-      "AvailableSpaces": 29
+      "SpaceType": 7,
+      "NumberOfSpaces": 7,
+      "AvailableSpaces": 0
      },
      {
       "SpaceType": 9,
-      "NumberOfSpaces": 2,
+      "NumberOfSpaces": 7,
       "AvailableSpaces": 0
      }
     ],
     "ServiceStatus": 1,
     "FullStatus": 0,
     "ChargeStatus": 1,
-    "DataCollectTime": "2026-12-25T08:19:32+08:00"
+    "DataCollectTime": "2026-12-26T08:13:39+08:00"
+   },
+   {
+    "CarParkID": "TPE1941",
+    "TotalSpaces": 5,
+    "AvailableSpaces": 1,
+    "Availabilities": [
+     {
+      "SpaceType": 1,
+      "NumberOfSpaces": 5,
+      "AvailableSpaces": 1
+     }
+    ],
+    "ServiceStatus": 1,
+    "FullStatus": 0,
+    "ChargeStatus": 1,
+    "DataCollectTime": "2026-12-26T08:13:54+08:00"
    }
   ]
  }
